@@ -1,0 +1,5213 @@
+[
+  {
+    "id": "cb-000ca481ef4998",
+    "name": "Bombeiros Voluntários de Cacilhas",
+    "address": "Avenida da Aliança Povo MFA, 855, 2800-253 Almada",
+    "phone": "212722520",
+    "latitude": 38.682208,
+    "longitude": -9.148895,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-00c74128b8b35a",
+    "name": "Bombeiros Municipais de Alpiarça",
+    "address": "Rua dos Bombeiros e da Música, 2090-070 Alpiarça",
+    "phone": "243558122",
+    "latitude": 39.256365,
+    "longitude": -8.586935,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-01445cdd251c94",
+    "name": "Bombeiros Voluntários de Alter do Chão",
+    "address": "Rua do Comércio, 71, 7440-066 Alter do Chão",
+    "phone": "245612314",
+    "latitude": 39.196627,
+    "longitude": -7.660813,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-0181b16cb2f98d",
+    "name": "Bombeiros Freixo Espada A Cinta",
+    "address": "Freixo de Espada à Cinta",
+    "phone": "279653230",
+    "latitude": 41.089553,
+    "longitude": -6.807706,
+    "source": "https://bombeirospinhalnovo.com/contatos-outras-corporacoes-norte-rio-douro/",
+    "coordinateSource": "https://www.openstreetmap.org/node/1569399462"
+  },
+  {
+    "id": "cb-01d41ba88453d7",
+    "name": "Bombeiros Voluntários de Guimarães",
+    "address": "Rua Teixeira de Pascoais, Apartado 161, 4801-073 Guimarães",
+    "phone": "253515444",
+    "latitude": 41.446744,
+    "longitude": -8.298367,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-021a95fda06948",
+    "name": "Bombeiros Voluntários de Armamar",
+    "address": "Avenida Doutor Oliveira Salazar, 14, 5110-122 Armamar",
+    "phone": "254855209",
+    "latitude": 41.10583,
+    "longitude": -7.69194,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-02566764b68fa8",
+    "name": "Corpo de Bombeiros do Nordeste",
+    "address": "Rua do Topo, 19630-166 NORDESTE",
+    "phone": "296488111",
+    "latitude": 37.835249,
+    "longitude": -25.145896,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/427595533"
+  },
+  {
+    "id": "cb-0398d761ed7477",
+    "name": "Bombeiros Voluntários de Seia",
+    "address": "Avenida 1 de Maio, 6270-479 Seia",
+    "phone": "238310310",
+    "latitude": 40.417037,
+    "longitude": -7.705637,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-0518be0b94effd",
+    "name": "Bombeiros Voluntários de Leiria",
+    "address": "Rua da Liberdade - Outeiros da Gândara, 2400-560 Leiria",
+    "phone": "244882015",
+    "latitude": 39.767545,
+    "longitude": -8.816474,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-058f3c7146407b",
+    "name": "Bombeiros Voluntários de Soure",
+    "address": "Soure",
+    "phone": "239506300",
+    "latitude": 40.060199,
+    "longitude": -8.625124,
+    "source": "https://www.bombeiroscoimbra.pt/federadas",
+    "coordinateSource": "https://www.openstreetmap.org/way/438852942"
+  },
+  {
+    "id": "cb-064e8dc968c87f",
+    "name": "Bombeiros Voluntários de Coimbrões",
+    "address": "Rua Bombeiros Voluntários de Coimbrões, 4400-057 Coimbrões CANIDELO",
+    "phone": "223722065",
+    "latitude": 41.126503,
+    "longitude": -8.629151,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-06aa6ff1dc4d8b",
+    "name": "Bombeiros Voluntários de Vila Nova de Santo André",
+    "address": "",
+    "phone": "269708741",
+    "latitude": 38.052997,
+    "longitude": -8.787888,
+    "source": "https://www.cm-santiagocacem.pt/municipio/freguesias/",
+    "coordinateSource": "https://www.openstreetmap.org/way/771335722"
+  },
+  {
+    "id": "cb-07849ee65d06f8",
+    "name": "Bombeiros Voluntários de Rio Maior",
+    "address": "Avenida Dr. João Afonso Calado da Maia, 2040- 333 Rio Maior",
+    "phone": "243999510",
+    "latitude": 39.335704,
+    "longitude": -8.930417,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-078839c9a14cd7",
+    "name": "Bombeiros Voluntários de Silves",
+    "address": "Rua Cruz da Palmeira, 2, 8300-131 Silves",
+    "phone": "282442411",
+    "latitude": 37.186854,
+    "longitude": -8.443915,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-09b67658f4077a",
+    "name": "Bombeiros Voluntários de Golegã",
+    "address": "Largo do Parque de Campismo 1A, 2150-125 Golegã",
+    "phone": "249979070",
+    "latitude": 39.400784,
+    "longitude": -8.485881,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-0becd5bbc183dd",
+    "name": "Bombeiros Voluntários de Beja",
+    "address": "Avenida Fialho de Almeida, 7800 Beja",
+    "phone": "284311660",
+    "latitude": 38.009881,
+    "longitude": -7.865225,
+    "source": "https://bombeiros-voluntarios-de-beja.webnode.pt/",
+    "coordinateSource": "https://www.openstreetmap.org/way/235686084"
+  },
+  {
+    "id": "cb-0c0779693e46c8",
+    "name": "Bombeiros Voluntários da Nazaré",
+    "address": "Avenida dos Bombeiros Voluntários da Nazaré, 13, 2450-082 Nazaré",
+    "phone": "262561350",
+    "latitude": 39.60073,
+    "longitude": -9.067966,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-0d572066c29231",
+    "name": "Bombeiros Voluntários de Macedo de Cavaleiros",
+    "address": "Rotunda dos Bombeiros, 5340-241 Macedo de Cavaleiros",
+    "phone": "278428530",
+    "latitude": 41.526537,
+    "longitude": -6.965376,
+    "source": "https://www.cm-braganca.pt/cmbraganca2020/uploads/writer_file/document/733/Riscos_Naturais_e_tecnol_gicos.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/712520982"
+  },
+  {
+    "id": "cb-0eb1468b8b4f9f",
+    "name": "Bombeiros Voluntários de Vila Nova de Famalicão",
+    "address": "Avenida Rebelo Mesquita, 136, Apartado 128, 4760-013 Vila Nova de Famalicão",
+    "phone": "252301112",
+    "latitude": 41.401008,
+    "longitude": -8.517505,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-0ef4e718303daf",
+    "name": "Bombeiros Voluntários de Amares",
+    "address": "Rua da Cintura",
+    "phone": "253900900",
+    "latitude": 41.626633,
+    "longitude": -8.369995,
+    "source": "https://bombeirospinhalnovo.com/contatos-outras-corporacoes-norte-rio-douro/",
+    "coordinateSource": "https://www.openstreetmap.org/way/166715546"
+  },
+  {
+    "id": "cb-0f808297acf50f",
+    "name": "Bombeiros Voluntários de Aljustrel",
+    "address": "Rua 31 de Janeiro, 7600-053 Aljustrel",
+    "phone": "284600130",
+    "latitude": 37.875943,
+    "longitude": -8.165269,
+    "source": "https://bombeirospinhalnovo.com/contatos-outras-corporacoes-sul-tejo/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1420217564"
+  },
+  {
+    "id": "cb-10055185f878e4",
+    "name": "Bombeiros Voluntários de Favaios",
+    "address": "Av.Nossa Senhora do Socorro, Favaios",
+    "phone": "259949342",
+    "latitude": 41.268889,
+    "longitude": -7.501989,
+    "source": "https://bvfavaios.com/",
+    "coordinateSource": "https://www.openstreetmap.org/way/682465807"
+  },
+  {
+    "id": "cb-1021bb6d8dc77a",
+    "name": "Bombeiros Voluntários de Farejinhas",
+    "address": "Rua dos Bombeiros Voluntários, 3600-272 Farejinhas",
+    "phone": "232382404",
+    "latitude": 40.908224,
+    "longitude": -7.900077,
+    "source": "https://www.bvfarejinhas.pt/contact/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1420214165"
+  },
+  {
+    "id": "cb-110769f19bd9c0",
+    "name": "Bombeiros Voluntários de Murça",
+    "address": "Rua Alfredo Pinto, 53, 5090-115 Murça",
+    "phone": "259512222",
+    "latitude": 41.40556,
+    "longitude": -7.45583,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-118b64a33d3603",
+    "name": "Bombeiros Voluntários de Miranda do Douro",
+    "address": "Estrada Nacional 218, 5210-003 Miranda do Douro",
+    "phone": "273432122",
+    "latitude": 41.4984,
+    "longitude": -6.272895,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-11b853c264747d",
+    "name": "Bombeiros Voluntários de Entre-os-Rios",
+    "address": "",
+    "phone": "255615337",
+    "latitude": 41.089602,
+    "longitude": -8.290467,
+    "source": "https://www.jf-riomau.pt/associacoes-colectividades",
+    "coordinateSource": "https://www.openstreetmap.org/way/391810110"
+  },
+  {
+    "id": "cb-12edbe53d2ae9b",
+    "name": "Bombeiros Voluntários de Arcos de Valdevez",
+    "address": "Rua Soares Pereira, 4970-465 Arcos de Valdevez",
+    "phone": "258520300",
+    "latitude": 41.847707,
+    "longitude": -8.420091,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-131dcf4f18a364",
+    "name": "Bombeiros Voluntários de Lamego",
+    "address": "Rua dos Bombeiros Voluntários, 5100-119 Lamego",
+    "phone": "963706111",
+    "latitude": 41.097197,
+    "longitude": -7.815067,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-134c1a872a0ed9",
+    "name": "Bombeiros Voluntários de Lourosa",
+    "address": "Avenida Principal, 4030, 4535-013 Lourosa",
+    "phone": "227442978",
+    "latitude": 40.978422,
+    "longitude": -8.537147,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-13b84e54092a89",
+    "name": "Bombeiros Voluntários de Barcelinhos",
+    "address": "Rua do Senhor do Galo, 43, 4755-066 Barcelos",
+    "phone": "253839700",
+    "latitude": 41.520512,
+    "longitude": -8.623998,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-1460c36d562e2a",
+    "name": "Bombeiros Voluntários de Albufeira",
+    "address": "Albufeira",
+    "phone": "289586333",
+    "latitude": 37.091862,
+    "longitude": -8.245085,
+    "source": "https://www.cm-albufeira.pt/artigo/campanha-de-sensibilizacao-para-prevencao-de-incendios-rurais-e-pocos-sem-protecao",
+    "coordinateSource": "https://www.openstreetmap.org/way/92446234"
+  },
+  {
+    "id": "cb-149054f040b932",
+    "name": "Bombeiros Voluntários de Carregal do Sal",
+    "address": "Avenida dos Bombeiros Voluntários, 3430-155 Carregal do Sal",
+    "phone": "232968250",
+    "latitude": 40.429279,
+    "longitude": -8.004764,
+    "source": "https://www.jf-oliveiradoconde.pt/pt_pt/utils",
+    "coordinateSource": "https://www.openstreetmap.org/way/279966333"
+  },
+  {
+    "id": "cb-149086e07ddc39",
+    "name": "Bombeiros Voluntários de Carrazeda de Ansiães",
+    "address": "Carrazeda de Ansiães",
+    "phone": "278616104",
+    "latitude": 41.241553,
+    "longitude": -7.307458,
+    "source": "https://bombeirospinhalnovo.com/contatos-corporacoes-norte-rio-douro/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1132615398"
+  },
+  {
+    "id": "cb-149d9cb4805a5e",
+    "name": "Bombeiros Voluntários de Fronteira",
+    "address": "Avenida Heróis dos Atoleiros, 54, 7460-101 Fronteira FRONTEIRA",
+    "phone": "245604500",
+    "latitude": 39.049352,
+    "longitude": -7.642353,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-15cdc37179dbfa",
+    "name": "Bombeiros Voluntários de Alenquer",
+    "address": "Alenquer",
+    "phone": "263711309",
+    "latitude": 39.048337,
+    "longitude": -9.005242,
+    "source": "https://bombeirospinhalnovo.com/contatos-corporacoes-entre-rios-mondego-e-tejo-distrito-lisboa/",
+    "coordinateSource": "https://www.openstreetmap.org/way/186632468"
+  },
+  {
+    "id": "cb-166b9b5b658e6f",
+    "name": "Bombeiros Voluntários de Peniche",
+    "address": "Avenida do Porto de Pesca, 2520-208 Peniche",
+    "phone": "262780000",
+    "latitude": 39.357811,
+    "longitude": -9.376203,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-18759b18f053cf",
+    "name": "Bombeiros Voluntários de Vila Nova de Cerveira",
+    "address": "Avenida das Comunidades Portuguesas, 4920-251 Vila Nova de Cerveira",
+    "phone": "251795315",
+    "latitude": 41.947363,
+    "longitude": -8.741138,
+    "source": "https://www.cm-vncerveira.pt/pages/333",
+    "coordinateSource": "https://www.openstreetmap.org/way/161392295"
+  },
+  {
+    "id": "cb-1916b366b0bda7",
+    "name": "Bombeiros Municipais de Sardoal",
+    "address": "Rua dos Bombeiros Municipais - Tapada da Torre, 2230-161 Sardoal",
+    "phone": "241850050",
+    "latitude": 39.542087,
+    "longitude": -8.160951,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-194c9315c87a25",
+    "name": "Bombeiros Voluntários de Vila Nova de Poiares",
+    "address": "Zona Industrial, lote 23, 3350-214 Vila Nova de Poiares",
+    "phone": "239429014",
+    "latitude": 40.211036,
+    "longitude": -8.241306,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-1ad2c3ce1209d8",
+    "name": "Bombeiros Voluntários de Pombal",
+    "address": "Rua Professor Mota Pinto, Apartado 26, 3100-901 Pombal",
+    "phone": "236212122",
+    "latitude": 39.919374,
+    "longitude": -8.629247,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-1b7f4949a574da",
+    "name": "Bombeiros Voluntários de Sendim",
+    "address": "Avenida do Ciclo, 5225-101 Sendim",
+    "phone": "273739121",
+    "latitude": 41.391111,
+    "longitude": -6.425556,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-1bc434bff3504f",
+    "name": "Bombeiros Voluntários de Esmoriz",
+    "address": "Avenida dos Correios, 3886-909 Esmoriz",
+    "phone": "256750600",
+    "latitude": 40.958372,
+    "longitude": -8.632813,
+    "source": "https://bvesmoriz.pt/boletiminformativo/04BoletimInfoBVEsmoriz04Fev2020.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/400391529"
+  },
+  {
+    "id": "cb-1c0e7912908069",
+    "name": "Bombeiros Voluntários de Vila Nova de Tazem",
+    "address": "Avenida Doutor Joaquim Borges, 6, 290-632 Vila Nova de Tazem",
+    "phone": "238486162",
+    "latitude": 40.503217,
+    "longitude": -7.701713,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-1c81c7e847f0da",
+    "name": "Bombeiros Voluntários de Ansião",
+    "address": "Avenida Doutor Victor Faveiro, 3240-153 Ansião",
+    "phone": "236670600",
+    "latitude": 39.913056,
+    "longitude": -8.438333,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-1cf00ac38038d8",
+    "name": "Bombeiros Voluntários de Esposende",
+    "address": "Rua dos Bombeiros, 4740-230 Esposende",
+    "phone": "253969110",
+    "latitude": 41.534001,
+    "longitude": -8.778418,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-1d69b01feebf04",
+    "name": "Bombeiros Voluntários da Azambuja",
+    "address": "Azambuja",
+    "phone": "263401144",
+    "latitude": 39.068063,
+    "longitude": -8.872559,
+    "source": "https://www.cm-azambuja.pt/contactos-2",
+    "coordinateSource": "https://www.openstreetmap.org/way/386903037"
+  },
+  {
+    "id": "cb-1eefcd617bd7d0",
+    "name": "Bombeiros Voluntários de Moreira da Maia",
+    "address": "Rua Doutor Farinhote, 4470-602 Maia",
+    "phone": "229421002",
+    "latitude": 41.24754,
+    "longitude": -8.663425,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-1f3a33c8bdab54",
+    "name": "Bombeiros Voluntários de Cabanas de Viriato",
+    "address": "Rua Viriato 319, 3430-649 Cabanas de Viriato",
+    "phone": "232691129",
+    "latitude": 40.481212,
+    "longitude": -7.976929,
+    "source": "https://www.cm-carregal.pt/cmcarregaldosal/uploads/document/file/1030/roteiro.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/1137563014"
+  },
+  {
+    "id": "cb-1fd98a7e1f102f",
+    "name": "Bombeiros Voluntários de Alvito",
+    "address": "Alvito",
+    "phone": "284480780",
+    "latitude": 38.259122,
+    "longitude": -7.994375,
+    "source": "https://www.jf-alvito.pt/informacoes/contactos-gerais",
+    "coordinateSource": "https://www.openstreetmap.org/node/4806673009"
+  },
+  {
+    "id": "cb-201944020db06d",
+    "name": "Bombeiros Voluntários de Oliveira de Azeméis",
+    "address": "Avenida Dona Maria I, 3720-919 Oliveira de Azeméis",
+    "phone": "256682122",
+    "latitude": 40.829137,
+    "longitude": -8.483407,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-20fd06738ebfe7",
+    "name": "Bombeiros Voluntários de Almeirim",
+    "address": "Rua Condessa da Junqueira, 50, 2080-069 Almeirim ALMEIRIM",
+    "phone": "243592122",
+    "latitude": 39.204594,
+    "longitude": -8.623698,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-20ff826d659c10",
+    "name": "Bombeiros São Vicente e Porto Moniz",
+    "address": "São Vicente e Porto Moniz",
+    "phone": "291842115",
+    "latitude": 32.801712,
+    "longitude": -17.043111,
+    "source": "https://www.madeira.gov.pt/drt/Estrutura/DRT/ContactosUteis",
+    "coordinateSource": "https://www.openstreetmap.org/node/671803108"
+  },
+  {
+    "id": "cb-210a87442feef2",
+    "name": "Bombeiros Voluntários Sul e Sueste",
+    "address": "Parque Industrial da Quimigal, R. 44 65, 2831-904 Barreiro",
+    "phone": "212073032",
+    "latitude": 38.66556,
+    "longitude": -9.06333,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-216dabba8e23a9",
+    "name": "Bombeiros Voluntários de Samora Correia",
+    "address": "Avenida O Século, 2135-190 Samora Correia",
+    "phone": "263651122",
+    "latitude": 38.928814,
+    "longitude": -8.878826,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-22f398a37d2395",
+    "name": "Bombeiros Voluntários de Marvão",
+    "address": "Outeiros, Santo António das Areias, 7330-215 Portalegre",
+    "phone": "245992095",
+    "latitude": 39.413505,
+    "longitude": -7.346237,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-237fa6fab4902c",
+    "name": "Bombeiros Voluntários do Porto",
+    "address": "Rua Rodrigues Sampaio, 145, 4000-425 Porto",
+    "phone": "222055845",
+    "latitude": 41.148597,
+    "longitude": -8.609875,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-23e67a1fd337bd",
+    "name": "Bombeiros Voluntários de Lagares da Beira",
+    "address": "Rua dos Bombeiros, 14, 3405–189 Lagares da Beira LAGARES -",
+    "phone": "238640112",
+    "latitude": 40.398611,
+    "longitude": -7.865,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-23e6af9d9f3d49",
+    "name": "Bombeiros Voluntários de Penamacor",
+    "address": "Rua dos Bombeiros Voluntários, 31, 6090-571 Penamacor",
+    "phone": "277394122",
+    "latitude": 40.169727,
+    "longitude": -7.169524,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-2560337e394453",
+    "name": "Bombeiros Voluntários de Vila Pouca de Aguiar",
+    "address": "Rua da Brangada 11, 5450-024 Vila Pouca de Aguiar",
+    "phone": "259419140",
+    "latitude": 41.492499,
+    "longitude": -7.644714,
+    "source": "https://cm-vpaguiar.pt/contactos/emergencia/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1478430761"
+  },
+  {
+    "id": "cb-26a5a083c95d5c",
+    "name": "Batalhão de Sapadores Bombeiros de Gaia",
+    "address": "Vila Nova de Gaia",
+    "phone": "223778000",
+    "latitude": 41.117937,
+    "longitude": -8.595147,
+    "source": "https://planos.prociv.pt/Documents/133288814790678670.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/259475550"
+  },
+  {
+    "id": "cb-2a5d42ae29e04a",
+    "name": "Bombeiros Voluntários de Pedrógão Grande",
+    "address": "Rua Doutor Júlio Baeta Rebelo, 3270-168 Pedrógão Grande",
+    "phone": "236486122",
+    "latitude": 39.914722,
+    "longitude": -8.149167,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-2b2290c718072b",
+    "name": "Bombeiros Voluntários de Vila Real e Cruz Verde - Comendador Botelho",
+    "address": "Largo dos Bombeiros Voluntários, 5000-640 Vila Real",
+    "phone": "259330510",
+    "latitude": 41.299092,
+    "longitude": -7.742828,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-2b24c22429a92e",
+    "name": "Bombeiros Voluntários do Cadaval",
+    "address": "Avenida dos Bombeiros",
+    "phone": "262699110",
+    "latitude": 39.241731,
+    "longitude": -9.102253,
+    "source": "https://bombeirospinhalnovo.com/contatos-corporacoes-entre-rios-mondego-e-tejo-distrito-lisboa/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1046185267"
+  },
+  {
+    "id": "cb-2b9d9e6ca0625a",
+    "name": "Bombeiros Voluntários das Taipas",
+    "address": "",
+    "phone": "253577483",
+    "latitude": 41.487628,
+    "longitude": -8.347806,
+    "source": "https://www.bvtaipas.com/site/contactos/",
+    "coordinateSource": "https://www.openstreetmap.org/node/1684667295"
+  },
+  {
+    "id": "cb-2bd0235925336f",
+    "name": "Bombeiros Voluntários de Alandroal",
+    "address": "Rua Doutor Manuel Viana Xavier Rodrigues, 7250-139 Alandroal",
+    "phone": "268431045",
+    "latitude": 38.699954,
+    "longitude": -7.400201,
+    "source": "https://bombeirospinhalnovo.com/contatos-outras-corporacoes-sul-tejo/",
+    "coordinateSource": "https://www.openstreetmap.org/way/803453335"
+  },
+  {
+    "id": "cb-2c6616775914e2",
+    "name": "Bombeiros Voluntários São Mamede de Infesta",
+    "address": "Avenida Marechal Gomes da Costa, 245, 4465-158 São Mamede de Infesta",
+    "phone": "229069160",
+    "latitude": 41.190772,
+    "longitude": -8.609071,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-2da22b02d5ca53",
+    "name": "Bombeiros Voluntários de Vieira de Leiria",
+    "address": "Rua 25 de Abril 2, 2430-778 Vieira de Leiria",
+    "phone": "244699080",
+    "latitude": 39.869054,
+    "longitude": -8.930366,
+    "source": "https://www.bvvl.pt/contactos",
+    "coordinateSource": "https://www.openstreetmap.org/way/357494237"
+  },
+  {
+    "id": "cb-2e094b40922345",
+    "name": "Bombeiros Voluntários de Gouveia",
+    "address": "Avenida dos Bombeiros Voluntários, 6290-520 Gouveia",
+    "phone": "238492138",
+    "latitude": 40.49199,
+    "longitude": -7.593151,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-2e917df408d590",
+    "name": "Bombeiros Voluntários de Moura",
+    "address": "Moura",
+    "phone": "285250250",
+    "latitude": 38.139205,
+    "longitude": -7.4559,
+    "source": "https://www.cm-moura.pt/emergengia/",
+    "coordinateSource": "https://www.openstreetmap.org/way/289488760"
+  },
+  {
+    "id": "cb-2f18a5ee35a3f4",
+    "name": "Bombeiros Voluntários de Setúbal",
+    "address": "Rua João de Deus, 1, 2900-412 Setúbal",
+    "phone": "265538090",
+    "latitude": 38.52061,
+    "longitude": -8.899195,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-2f1dc1ae1a0dad",
+    "name": "Bombeiros Voluntários de Mértola",
+    "address": "Estrada da Circunvalação, 7750-305 Mértola",
+    "phone": "286610010",
+    "latitude": 37.640638,
+    "longitude": -7.663234,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-3250e33c12c184",
+    "name": "Bombeiros Voluntários de Sines",
+    "address": "Avenida General Humberto Delgado, 7520 - 106 Sines SINES",
+    "phone": "269870500",
+    "latitude": 37.95948,
+    "longitude": -8.852534,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-3264a82c7c778e",
+    "name": "Bombeiros Voluntários de Ferreira do Zêzere",
+    "address": "Rua Alfredo Keil, 14, 2240-346 Ferreira do Zêzere",
+    "phone": "249362028",
+    "latitude": 39.691493,
+    "longitude": -8.289342,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-3295aec7727155",
+    "name": "Bombeiros Voluntários de Pernes",
+    "address": "Rua Manuel da Silva Vieira, 2000-495 Pernes",
+    "phone": "243440500",
+    "latitude": 39.376679,
+    "longitude": -8.661372,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-337f99802223fa",
+    "name": "Bombeiros Voluntários de Valpaços",
+    "address": "Avenida Nossa Senhora da Saúde, 5430-201 Valpaços",
+    "phone": "278711385",
+    "latitude": 41.611111,
+    "longitude": -7.305833,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-346f8e9f3f137d",
+    "name": "Bombeiros Voluntários de Avintes",
+    "address": "Rua 5 de Outubro, 4093, 4430-804 Avintes",
+    "phone": "227820230",
+    "latitude": 41.113655,
+    "longitude": -8.560951,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-34aee9a5787715",
+    "name": "Bombeiros Voluntários de Lagoa",
+    "address": "",
+    "phone": "282352888",
+    "latitude": 37.132359,
+    "longitude": -8.44958,
+    "source": "https://www.jf-porches.pt/informacoes/contactos-gerais",
+    "coordinateSource": "https://www.openstreetmap.org/way/106952217"
+  },
+  {
+    "id": "cb-34d62847139152",
+    "name": "Bombeiros Voluntários de Góis",
+    "address": "Rua Comandante Bebiano Baeta Neves, 3330-316 Góis",
+    "phone": "235771122",
+    "latitude": 40.156198,
+    "longitude": -8.10942,
+    "source": "https://www.bombeiroscoimbra.pt/federadas",
+    "coordinateSource": "https://www.openstreetmap.org/way/1420253514"
+  },
+  {
+    "id": "cb-35e7cc51fd9a69",
+    "name": "Bombeiros Voluntários de Castelo de Paiva",
+    "address": "Avenida General Humberto Delgado, 4550-101 Castelo de Paiva",
+    "phone": "255690550",
+    "latitude": 41.04166,
+    "longitude": -8.273567,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-36b735bdc9cd1e",
+    "name": "Bombeiros Voluntários de Mealhada",
+    "address": "Mealhada",
+    "phone": "231202122",
+    "latitude": 40.377179,
+    "longitude": -8.448708,
+    "source": "https://bombeirospinhalnovo.com/contatos-outras-corporacoes-entre-os-rios-douro-e-mondego/",
+    "coordinateSource": "https://www.openstreetmap.org/way/385517008"
+  },
+  {
+    "id": "cb-3987282e16ccb7",
+    "name": "Bombeiros Voluntários Flavienses",
+    "address": "Rua do Campo da Fonte 69, 5400-161 Chaves",
+    "phone": "276322122",
+    "latitude": 41.736705,
+    "longitude": -7.462251,
+    "source": "https://bombeirospinhalnovo.com/contatos-outras-corporacoes-norte-rio-douro/",
+    "coordinateSource": "https://www.openstreetmap.org/way/843861861"
+  },
+  {
+    "id": "cb-3bc9ea998742cd",
+    "name": "Bombeiros Voluntários de São João da Pesqueira",
+    "address": "",
+    "phone": "254484293",
+    "latitude": 41.146373,
+    "longitude": -7.403021,
+    "source": "https://bombeirospinhalnovo.com/contatos-outras-corporacoes-entre-os-rios-douro-e-mondego/",
+    "coordinateSource": "https://www.openstreetmap.org/way/349671971"
+  },
+  {
+    "id": "cb-3cf164260e433c",
+    "name": "Bombeiros Voluntários de Salto",
+    "address": "Montalegre",
+    "phone": "253659444",
+    "latitude": 41.638434,
+    "longitude": -7.946074,
+    "source": "https://www.cm-montalegre.pt/cmmontalegre/uploads/document/file/43/mapa_tur.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/156186089"
+  },
+  {
+    "id": "cb-3d5c57ec09165b",
+    "name": "Bombeiros Voluntários Egitanienses",
+    "address": "Avenida Bombeiros Voluntários Egitanienses, 6300-523 Guarda",
+    "phone": "271222115",
+    "latitude": 40.535491,
+    "longitude": -7.289808,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-3dbadb32cce775",
+    "name": "Bombeiros Voluntários de Faro",
+    "address": "Rua Comandante Francisco Manuel, 7 a 13, 8000-250 Faro",
+    "phone": "289803066",
+    "latitude": 37.01439,
+    "longitude": -7.935454,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-3de5299e151ea8",
+    "name": "Bombeiros de Pinhal Novo",
+    "address": "Avenida da Liberdade, 2955-114 Pinhal Novo",
+    "phone": "212388440",
+    "latitude": 38.634167,
+    "longitude": -8.916294,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-3e404c8eeb5b3c",
+    "name": "Corpo de Bombeiros de S. Roque do Pico",
+    "address": "Rua Dr. Tibério de Ávila Brasil 9940-365 SÃO ROQUE DO PICO",
+    "phone": "292642315",
+    "latitude": 38.524435,
+    "longitude": -28.321153,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/725949700"
+  },
+  {
+    "id": "cb-3f5207bc7d4b11",
+    "name": "Bombeiros Voluntários de Paredes de Coura",
+    "address": "Rua 25 de Abril, 4940-526 Paredes de Coura",
+    "phone": "251780300",
+    "latitude": 41.910384,
+    "longitude": -8.558582,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-3f68dd4aa894cf",
+    "name": "Associação dos Bombeiros Voluntários do Fundão",
+    "address": "Fundão",
+    "phone": "275772700",
+    "latitude": 40.142956,
+    "longitude": -7.497047,
+    "source": "https://www.cm-fundao.pt/index.php/documentos/category/37-planos-municipais?download=55%3Aplano-operacional-municipal#page=11",
+    "coordinateSource": "https://www.openstreetmap.org/way/433296787"
+  },
+  {
+    "id": "cb-404f3fc70f3bec",
+    "name": "Bombeiros Voluntários de Póvoa de Lanhoso",
+    "address": "",
+    "phone": "253639249",
+    "latitude": 41.579374,
+    "longitude": -8.273697,
+    "source": "https://bvpovoadelanhoso.pt/contactos/",
+    "coordinateSource": "https://www.openstreetmap.org/node/4536685493"
+  },
+  {
+    "id": "cb-4066ee3166e356",
+    "name": "Bombeiros Voluntários de Miranda do Corvo",
+    "address": "Miranda do Corvo",
+    "phone": "239532194",
+    "latitude": 40.094737,
+    "longitude": -8.335668,
+    "source": "https://www.jf-lamas.pt/informacoes/contactos-gerais",
+    "coordinateSource": "https://www.openstreetmap.org/way/1493222354"
+  },
+  {
+    "id": "cb-40939bbe89e715",
+    "name": "Bombeiros Voluntários de São Romão",
+    "address": "Seia",
+    "phone": "238310220",
+    "latitude": 40.40464,
+    "longitude": -7.716064,
+    "source": "https://cm-seia.pt/municipio/associativismo/",
+    "coordinateSource": "https://www.openstreetmap.org/way/682698757"
+  },
+  {
+    "id": "cb-409df179e2d23e",
+    "name": "Bombeiros Voluntários de Colares",
+    "address": "Avenida dos Bombeiros Voluntários 10, Colares",
+    "phone": "219290027",
+    "latitude": 38.800684,
+    "longitude": -9.445786,
+    "source": "https://ahbvcolares.pt/Contactos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/115683632"
+  },
+  {
+    "id": "cb-40e1e2812aaf05",
+    "name": "Bombeiros Voluntários de Vidigueira",
+    "address": "Estrada da Circunvalação, 7960 Vidigueira",
+    "phone": "284437000",
+    "latitude": 38.206902,
+    "longitude": -7.803878,
+    "source": "https://www.bvvidigueira.pt/",
+    "coordinateSource": "https://www.openstreetmap.org/node/1256691734"
+  },
+  {
+    "id": "cb-41079b1945a96e",
+    "name": "Bombeiros Voluntários Torrejanos",
+    "address": "Avenida dos Bombeiros Voluntários, 25, 2350-679 Torres Novas TORRES NOVAS",
+    "phone": "249839550",
+    "latitude": 39.48002,
+    "longitude": -8.535376,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-4116daef0d9953",
+    "name": "Bombeiros Voluntários de Santo Tirso",
+    "address": "Rua de Celanova, 4780-734 Santo Tirso",
+    "phone": "252853036",
+    "latitude": 41.33944,
+    "longitude": -8.48583,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-43c1d3574f0ea5",
+    "name": "Bombeiros Voluntários do Peso da Régua",
+    "address": "Peso da Régua",
+    "phone": "254312352",
+    "latitude": 41.163842,
+    "longitude": -7.78897,
+    "source": "https://www.cm-pesoregua.pt/cmpesodaregua/uploads/document/file/103/agenda_abril07.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/1499630016"
+  },
+  {
+    "id": "cb-44e867f29b0c2e",
+    "name": "Bombeiros do Porto Santo",
+    "address": "Porto Santo",
+    "phone": "291982115",
+    "latitude": 33.071721,
+    "longitude": -16.342607,
+    "source": "https://www.madeira.gov.pt/drt/Estrutura/DRT/ContactosUteis",
+    "coordinateSource": "https://www.openstreetmap.org/way/634000842"
+  },
+  {
+    "id": "cb-456d98b0a44bb7",
+    "name": "Bombeiros Municipais do Funchal",
+    "address": "Funchal",
+    "phone": "291200930",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://www.madeira.gov.pt/drt/Estrutura/DRT/ContactosUteis"
+  },
+  {
+    "id": "cb-45a07989de462c",
+    "name": "Bombeiros Voluntários de São Pedro do Sul",
+    "address": "Rua Serpa Pinto, 699, 3660-512 São Pedro do Sul",
+    "phone": "232720110",
+    "latitude": 40.761773,
+    "longitude": -8.062277,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-4648dd59be5cda",
+    "name": "Bombeiros Voluntários da Batalha",
+    "address": "Rua dos Bombeiros Voluntários, 2440-117",
+    "phone": "244768500",
+    "latitude": 39.655985,
+    "longitude": -8.823238,
+    "source": "https://www.jf-batalha.pt/autarquia/noticias/96-numeros_de_telefone_importantes_e_de_emergencia",
+    "coordinateSource": "https://www.openstreetmap.org/way/244281040"
+  },
+  {
+    "id": "cb-46be40e5e8da84",
+    "name": "Bombeiros Voluntários de Mogadouro",
+    "address": "Avenida do Regimento de Comandos, 9, 5200-206 Mogadouro",
+    "phone": "279340020",
+    "latitude": 41.340556,
+    "longitude": -6.711944,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-473e1436a4166f",
+    "name": "Bombeiros Voluntários de Monção",
+    "address": "Quinta da Caldeira, 4950-421 Monção-",
+    "phone": "251652303",
+    "latitude": 42.07636,
+    "longitude": -8.475353,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-47575c4eaf636b",
+    "name": "Bombeiros Voluntários de Tábua",
+    "address": "Rua Doutor Francisco Beirão, 3420-325 Tábua",
+    "phone": "235412122",
+    "latitude": 40.360194,
+    "longitude": -8.029236,
+    "source": "https://cm-tabua.pt/autarquia/contactos-e-informacoes/contactos-uteis/",
+    "coordinateSource": "https://www.openstreetmap.org/node/5804313307"
+  },
+  {
+    "id": "cb-47fe2bd1c0ef20",
+    "name": "Bombeiros Voluntários de Évora",
+    "address": "Avenida dos Bombeiros Voluntários, 7000-754 Évora",
+    "phone": "266702122",
+    "latitude": 38.567602,
+    "longitude": -7.902146,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-4890a031ab4e87",
+    "name": "Bombeiros Municipais de Santarém",
+    "address": "Rua Zeferino Brandão",
+    "phone": "243333122",
+    "latitude": 39.239965,
+    "longitude": -8.68683,
+    "source": "https://bombeirospinhalnovo.com/111_contatos-outras-corporacoes-entre-rios-mondego-e-tejo/",
+    "coordinateSource": "https://www.openstreetmap.org/node/2641101464"
+  },
+  {
+    "id": "cb-48df70ec1e2705",
+    "name": "Bombeiros Mistos de Alcácer do Sal",
+    "address": "Rua dos Ciprestes, 7580-095 Alcácer do Sal",
+    "phone": "265610200",
+    "latitude": 38.379739,
+    "longitude": -8.521128,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-4966c937226531",
+    "name": "Bombeiros Voluntários de Vidago",
+    "address": "",
+    "phone": "276907122",
+    "latitude": 41.638356,
+    "longitude": -7.572801,
+    "source": "https://bombeirospinhalnovo.com/contatos-corporacoes-norte-rio-douro/",
+    "coordinateSource": "https://www.openstreetmap.org/way/886323613"
+  },
+  {
+    "id": "cb-49cf655027c823",
+    "name": "Bombeiros Voluntários de Lagares da Beira",
+    "address": "Rua dos Bombeiros, 14, 3405–189 Lagares da Beira",
+    "phone": "238745130",
+    "latitude": 40.398611,
+    "longitude": -7.865,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-4a3989b17fe2b4",
+    "name": "Bombeiros Voluntários de Mirandela",
+    "address": "Avenida dos Bombeiros Voluntários, 238, 5370-206 Mirandela",
+    "phone": "278201080",
+    "latitude": 41.483622,
+    "longitude": -7.175076,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-4b810a1002b004",
+    "name": "Bombeiros Voluntários de Riba D´Ave",
+    "address": "Avenida Cidade Abreu e Lima, 4765-181 Riba de Ave",
+    "phone": "252900200",
+    "latitude": 41.397343,
+    "longitude": -8.389191,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-4c5dea3b0cae06",
+    "name": "Bombeiros Voluntários de Penacova",
+    "address": "Avenida João António Gomes 1",
+    "phone": "239477469",
+    "latitude": 40.268239,
+    "longitude": -8.283228,
+    "source": "https://www.bombeiroscoimbra.pt/federadas",
+    "coordinateSource": "https://www.openstreetmap.org/way/338462914"
+  },
+  {
+    "id": "cb-4d416afb0b11fb",
+    "name": "Bombeiros Voluntários de Almada",
+    "address": "Rua Cândido Capilé, 13/14, 2800-043 Almada ALMADA",
+    "phone": "212722290",
+    "latitude": 38.681013,
+    "longitude": -9.158821,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-4d5507917985b3",
+    "name": "Bombeiros Voluntários de Alvaiázere",
+    "address": "R. Comandante António Gonçalves, 44, 3250-163 Alvaiázere",
+    "phone": "236650510",
+    "latitude": 39.827076,
+    "longitude": -8.3871,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-4d5d07394b5ce5",
+    "name": "Bombeiros Voluntários de Campo Maior",
+    "address": "Rua dos Bombeiros Voluntários, 7370-205 Campo Maior",
+    "phone": "268686227",
+    "latitude": 39.012903,
+    "longitude": -7.063335,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-4d9d65df4a5eb6",
+    "name": "Bombeiros Voluntários",
+    "address": "",
+    "phone": "261941815",
+    "latitude": 39.01926,
+    "longitude": -9.15551,
+    "source": "https://www.bvsobral.com/wp-content/uploads/2023/12/Relatorio-e-anexos1.pdf#page=2",
+    "coordinateSource": "https://www.openstreetmap.org/way/1491987637"
+  },
+  {
+    "id": "cb-4eb962f673cb0f",
+    "name": "Bombeiros de Alpiarça",
+    "address": "Rua dos Bombeiros e da Música, 2090-070 Alpiarça",
+    "phone": "243558122",
+    "latitude": 39.256231,
+    "longitude": -8.586974,
+    "source": "https://www.cm-alpiarca.pt/contactos",
+    "coordinateSource": "https://www.openstreetmap.org/node/9559008300"
+  },
+  {
+    "id": "cb-4ed2c7580dd458",
+    "name": "Bombeiros – Carcavelos e S. Domingos Rana",
+    "address": "Cascais",
+    "phone": "214584700",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://jf-sdrana.pt/autarquia/instituicoes/"
+  },
+  {
+    "id": "cb-4f59b1dae46c81",
+    "name": "Bombeiros – Oeiras",
+    "address": "Oeiras",
+    "phone": "214409600",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://bombeirospinhalnovo.com/contatos-corporacoes-entre-rios-mondego-e-tejo-distrito-lisboa/"
+  },
+  {
+    "id": "cb-4f8f82c4c474db",
+    "name": "Bombeiros Voluntários de Fontes",
+    "address": "Largo do Cruzeiro, 5030-112 Fontes SMP",
+    "phone": "254810200",
+    "latitude": 41.22917,
+    "longitude": -7.81667,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-50c08891a02b15",
+    "name": "Bombeiros Voluntários de Merceana",
+    "address": "Rua dos Bombeiros Voluntários, 2580-087 Merceana",
+    "phone": "263766010",
+    "latitude": 39.092795,
+    "longitude": -9.11318,
+    "source": "https://bombeirospinhalnovo.com/contatos-corporacoes-entre-rios-mondego-e-tejo-distrito-lisboa/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1420264315"
+  },
+  {
+    "id": "cb-5145877a6bfceb",
+    "name": "Bombeiros Voluntários de Vila Nova de Paiva",
+    "address": "Vila Nova de Paiva",
+    "phone": "232604181",
+    "latitude": 40.852815,
+    "longitude": -7.729442,
+    "source": "https://www.bvvnpaiva.pt/",
+    "coordinateSource": "https://www.openstreetmap.org/way/864698420"
+  },
+  {
+    "id": "cb-514f99df4fc01f",
+    "name": "Bombeiros Voluntários de Nespereira",
+    "address": "",
+    "phone": "256955445",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://bvnespereira.pt/"
+  },
+  {
+    "id": "cb-5183b20f64f5a2",
+    "name": "Bombeiros Voluntários de Oliveira de Frades",
+    "address": "Rua 7 de outubro, Oliveira de Frades",
+    "phone": "232761115",
+    "latitude": 40.732491,
+    "longitude": -8.174083,
+    "source": "https://bvofrades.pt/contactos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/910661606"
+  },
+  {
+    "id": "cb-523ed0359590b0",
+    "name": "Bombeiros Voluntários de Penafiel",
+    "address": "Largo dos Bombeiros Voluntários, 2 a 6, Apartado 47, 4560-909 Penafiel",
+    "phone": "255212122",
+    "latitude": 41.207891,
+    "longitude": -8.281404,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-54178d408a19cf",
+    "name": "Bombeiros Voluntários de Serpa",
+    "address": "Serpa",
+    "phone": "284540030",
+    "latitude": 37.948415,
+    "longitude": -7.595883,
+    "source": "https://www.bvserpa.pt/",
+    "coordinateSource": "https://www.openstreetmap.org/node/1615188108"
+  },
+  {
+    "id": "cb-544edd6075fd9b",
+    "name": "Bombeiros Voluntários de Sanfins do Douro",
+    "address": "",
+    "phone": "259686132",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://www.bvsd.pt/"
+  },
+  {
+    "id": "cb-5686c087695249",
+    "name": "Bombeiros Voluntários de Cête",
+    "address": "Rua de Belo Horizonte, 4580-313 Cête",
+    "phone": "255752222",
+    "latitude": 41.171916,
+    "longitude": -8.358361,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-5791e71e17915e",
+    "name": "Bombeiros Voluntários de São Brás Alportel",
+    "address": "Rua Vasco Gama, 8150 São Brás de Alportel",
+    "phone": "289842606",
+    "latitude": 37.151928,
+    "longitude": -7.883798,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-57faec43ad190a",
+    "name": "Bombeiros Voluntários de Sátão",
+    "address": "Rua dos Bombeiros Voluntários, 24, 3560-170 Sátão",
+    "phone": "232981325",
+    "latitude": 40.743313,
+    "longitude": -7.733725,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-580183d1a21468",
+    "name": "Bombeiros Voluntários de Celorico da Beira",
+    "address": "Rua dos Bombeiros Voluntários, 2, 6360-344 Celorico da Beira",
+    "phone": "271742777",
+    "latitude": 40.637849,
+    "longitude": -7.388701,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-58122d91d48353",
+    "name": "Bombeiros Voluntários de Vila Nova de Oliveirinha",
+    "address": "Rua Octávio Pegado, 3420-457 Vila Nova de Oliveirinha",
+    "phone": "238604887",
+    "latitude": 40.358461,
+    "longitude": -7.912098,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-582278a4da5a11",
+    "name": "Bombeiros Voluntários de Portel",
+    "address": "Rua da Vidigueira 24, 7220-403 Portel",
+    "phone": "266619200",
+    "latitude": 38.305761,
+    "longitude": -7.708571,
+    "source": "https://www.jf-veracruz.pt/informacoes/contactos-gerais",
+    "coordinateSource": "https://www.openstreetmap.org/node/6022441072"
+  },
+  {
+    "id": "cb-586964032ad0c4",
+    "name": "Bombeiros Voluntários de Arronches",
+    "address": "Rua Movimento das Forças Armadas, 7340-034 Arronches",
+    "phone": "245583274",
+    "latitude": 39.120793,
+    "longitude": -7.284097,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-58b1e11a1b151d",
+    "name": "Bombeiros Voluntários de Castelo de Vide",
+    "address": "Estrada Nacional, 246-1, Apartado 23, 7320-147 Castelo de Vide",
+    "phone": "245901444",
+    "latitude": 39.414167,
+    "longitude": -7.456667,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-58c96cc2bfbf39",
+    "name": "Bombeiros Voluntários de Aljezur",
+    "address": "Rua dos Bombeiros Voluntários, 8670-084 Aljezur",
+    "phone": "282990140",
+    "latitude": 37.318056,
+    "longitude": -8.798333,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-593336393d9773",
+    "name": "Bombeiros Voluntários de Vila Franca de Xira",
+    "address": "Vila Franca de Xira",
+    "phone": "263280650",
+    "latitude": 38.959371,
+    "longitude": -8.986664,
+    "source": "https://jf-vfxira.pt/contact-us-05/",
+    "coordinateSource": "https://www.openstreetmap.org/way/310083963"
+  },
+  {
+    "id": "cb-59c4889d5b636f",
+    "name": "Bombeiros Voluntários de Mira de Aire",
+    "address": "Rua dos Bombeiros Voluntários de Mira de Aire 84, 2485-219",
+    "phone": "244440115",
+    "latitude": 39.544697,
+    "longitude": -8.720568,
+    "source": "https://www.bvmiradeaire.pt/uteis.php",
+    "coordinateSource": "https://www.openstreetmap.org/way/437590600"
+  },
+  {
+    "id": "cb-59ff0c3186145a",
+    "name": "Bombeiros Voluntários de Provesende",
+    "address": "Rua Cimo da Vila, 5060-253 Provesende",
+    "phone": "254732492",
+    "latitude": 41.21806,
+    "longitude": -7.56556,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-5a7570eb34e410",
+    "name": "Bombeiros Voluntários de Salvação Pública e Cruz Branca de Vila Real",
+    "address": "Rua da Levada, 70, 5000-061 Vila Real",
+    "phone": "259340900",
+    "latitude": 41.315106,
+    "longitude": -7.730984,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-5acb473e312723",
+    "name": "Bombeiros Voluntários de Águeda",
+    "address": "Avenida 25 de Abril, 3750-101 Águeda",
+    "phone": "234610100",
+    "latitude": 40.572148,
+    "longitude": -8.443571,
+    "source": "https://www.jf-agueda.pt/informacoes/contactos-gerais",
+    "coordinateSource": "https://www.openstreetmap.org/way/86579505"
+  },
+  {
+    "id": "cb-5bfcfa2d2782de",
+    "name": "Quartel dos Bombeiros Voluntários de Câmara de Lobos",
+    "address": "Rua Frei Pedro da Guarda 51, 9300 Câmara de Lobos",
+    "phone": "291911444",
+    "latitude": 32.654583,
+    "longitude": -16.971228,
+    "source": "https://jf-estreitodecamaradelobos.pt/informacoes/contactos-uteis",
+    "coordinateSource": "https://www.openstreetmap.org/node/3880021065"
+  },
+  {
+    "id": "cb-5ca10412b529f1",
+    "name": "Bombeiros Voluntários de Arraiolos",
+    "address": "Rua dos Bombeiros Voluntários, Lotes 3 e 4, 7040-038 Arraiolos",
+    "phone": "266490050",
+    "latitude": 38.720441,
+    "longitude": -7.988681,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-5e7265105be98e",
+    "name": "Bombeiros Voluntários de São Bartolomeu de Messines",
+    "address": "Rua João de Deus, 8375-909 São Bartolomeu de Messines",
+    "phone": "282339633",
+    "latitude": 37.259265,
+    "longitude": -8.292671,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-5e8e912e13db14",
+    "name": "Bombeiros Voluntários de Paço de Sousa",
+    "address": "",
+    "phone": "255752230",
+    "latitude": 41.167604,
+    "longitude": -8.346647,
+    "source": "https://bombeirospinhalnovo.com/contatos-corporacoes-norte-rio-douro/",
+    "coordinateSource": "https://www.openstreetmap.org/way/125484568"
+  },
+  {
+    "id": "cb-5fc55eb76ef7e6",
+    "name": "Associação Humanitária dos Bombeiros Voluntários do Juncal",
+    "address": "Rua dos Bombeiros 6, 2480-375 Juncal",
+    "phone": "244470115",
+    "latitude": 39.600888,
+    "longitude": -8.901779,
+    "source": "https://www.municipio-portodemos.pt/cmportomos/uploads/writer_file/document/10420/diagnostico_social____final.pdf#page=87",
+    "coordinateSource": "https://www.openstreetmap.org/way/1474722576"
+  },
+  {
+    "id": "cb-5fe189ef765a87",
+    "name": "Bombeiros Voluntários de Sabrosa",
+    "address": "Avenida dos Combatentes da Grande Guerra, 4, 5060-302 Sabrosa",
+    "phone": "259939412",
+    "latitude": 41.26611,
+    "longitude": -7.57639,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-6004b28576f8e1",
+    "name": "Bombeiros Voluntários Madeirenses",
+    "address": "Funchal",
+    "phone": "291225067",
+    "latitude": 32.653674,
+    "longitude": -16.901489,
+    "source": "https://www.madeira.gov.pt/drt/Estrutura/DRT/ContactosUteis",
+    "coordinateSource": "https://www.openstreetmap.org/way/379116513"
+  },
+  {
+    "id": "cb-60aa5856fa3c36",
+    "name": "Bombeiros Voluntários de Caxarias",
+    "address": "Rua dos Bombeiros Voluntários, 5, 2435-123 Caxarias",
+    "phone": "249574456",
+    "latitude": 39.715516,
+    "longitude": -8.54003,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-60ba1b1887a89b",
+    "name": "Bombeiros Voluntários de São Pedro da Cova",
+    "address": "Rua de São Pedro, 1, 4510-430 São Pedro da Cova",
+    "phone": "224664380",
+    "latitude": 41.152397,
+    "longitude": -8.510366,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-6133dd9c0cf8bd",
+    "name": "Bombeiros Voluntários de Santarém",
+    "address": "Avenida Prof. Doutor Joaquim Veríssimo Serrão, 2005-172 Santarém",
+    "phone": "243377900",
+    "latitude": 39.24381,
+    "longitude": -8.692136,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-6362d472bd7c4f",
+    "name": "Bombeiros Voluntários de Loriga",
+    "address": "Avenida do Brasil, 6270-076 Loriga",
+    "phone": "238953255",
+    "latitude": 40.328116,
+    "longitude": -7.690002,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-6445f2323c1fb6",
+    "name": "Bombeiros Voluntários de Gonçalo",
+    "address": "Sítio da Cascalheira, 6300-115 Gonçalo",
+    "phone": "275434228",
+    "latitude": 40.414907,
+    "longitude": -7.343289,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-659d5e153b769c",
+    "name": "Bombeiros Voluntários das Caldas da Rainha",
+    "address": "Rua 31 de Janeiro, 2500-118 Caldas da Rainha",
+    "phone": "262840550",
+    "latitude": 39.410231,
+    "longitude": -9.137114,
+    "source": "https://www.bombeiroscrainha.pt/contactos",
+    "coordinateSource": "https://www.openstreetmap.org/way/1420264115"
+  },
+  {
+    "id": "cb-65bbcd4cfa55c4",
+    "name": "Bombeiros Voluntários de Vila Nova da Barquinha",
+    "address": "Rua dos Bombeiros, 2260-415 Vila Nova da Barquinha",
+    "phone": "249710629",
+    "latitude": 39.460448,
+    "longitude": -8.435091,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-662383b4252030",
+    "name": "Bombeiros Voluntários da Lourinhã",
+    "address": "Rua Vale Geões, 2530-888 Lourinhã",
+    "phone": "261419500",
+    "latitude": 39.253475,
+    "longitude": -9.299827,
+    "source": "https://bombeirospinhalnovo.com/contatos-corporacoes-entre-rios-mondego-e-tejo-distrito-lisboa/",
+    "coordinateSource": "https://www.openstreetmap.org/way/180548555"
+  },
+  {
+    "id": "cb-66b6f5adb77d3e",
+    "name": "Bombeiros Voluntários de Loures",
+    "address": "Rua Guilherme Henrique Soromenho",
+    "phone": "219839999",
+    "latitude": 38.827702,
+    "longitude": -9.166267,
+    "source": "https://www.jf-lousa.pt/index.php/informacoes/contactos-gerais",
+    "coordinateSource": "https://www.openstreetmap.org/way/136710643"
+  },
+  {
+    "id": "cb-671ac06ce09def",
+    "name": "Corpo de Bombeiros da Povoação",
+    "address": "Estrada Regional n.º 1 – 1º Lomba do Cavaleiro 9650-309 POVOAÇÃO",
+    "phone": "296550050",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/"
+  },
+  {
+    "id": "cb-678a666b52553b",
+    "name": "Bombeiros – Amadora",
+    "address": "Amadora",
+    "phone": "214981100",
+    "latitude": 38.757837,
+    "longitude": -9.230145,
+    "source": "https://www.cm-amadora.pt/images/PROTECAO_CIVIL/PDF/SENSI_PUBLICA/2020/guia_protecao_seguranca_protecao_civil_amadora.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/100533724"
+  },
+  {
+    "id": "cb-686af0ecf668fd",
+    "name": "Bombeiros Voluntários de Elvas",
+    "address": "Avenida dos Bombeiros Voluntários de Elvas, 7350-099 Elvas ASSUNÇAO",
+    "phone": "268636320",
+    "latitude": 38.870155,
+    "longitude": -7.160905,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-68e88cd250a5c8",
+    "name": "Bombeiros Voluntários de Mira",
+    "address": "Rua dos Bombeiros Voluntários de Mira, 139, 3070-331 Mira",
+    "phone": "231480675",
+    "latitude": 40.428466,
+    "longitude": -8.741312,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-6b0122641226a0",
+    "name": "Bombeiros Voluntários de Proença-a-Nova",
+    "address": "Largo dos Bombeiros, 6150-411 Proença-a-Nova",
+    "phone": "274671444",
+    "latitude": 39.750275,
+    "longitude": -7.922815,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-6b588c55c8d5b2",
+    "name": "Bombeiros Voluntários de Vila Velha de Ródão",
+    "address": "Rua de Santana, 6030-230 Vila Velha de Ródão",
+    "phone": "272541022",
+    "latitude": 39.659912,
+    "longitude": -7.678756,
+    "source": "https://cm-vvrodao.pt/municipio/servicos-municipais/protecao-civil/contactos.aspx",
+    "coordinateSource": "https://www.openstreetmap.org/way/1495809501"
+  },
+  {
+    "id": "cb-6b9c061ff5fbdc",
+    "name": "Quartel dos Bombeiros Sapadores de Coimbra",
+    "address": "Coimbra",
+    "phone": "239792800",
+    "latitude": 40.193722,
+    "longitude": -8.413354,
+    "source": "https://www.bombeiroscoimbra.pt/federadas",
+    "coordinateSource": "https://www.openstreetmap.org/way/932606102"
+  },
+  {
+    "id": "cb-6be295526f2521",
+    "name": "Bombeiros Voluntários de Cernache do Bonjardim",
+    "address": "Rua dos Pinheiros, 42, 6100-266 Cernache do Bonjardim",
+    "phone": "274800070",
+    "latitude": 39.813875,
+    "longitude": -8.191187,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-6c32089cc6466b",
+    "name": "Bombeiros de Santa Cruz",
+    "address": "Santa Cruz",
+    "phone": "291520112",
+    "latitude": 32.686743,
+    "longitude": -16.794265,
+    "source": "https://www.madeira.gov.pt/drt/Estrutura/DRT/ContactosUteis",
+    "coordinateSource": "https://www.openstreetmap.org/way/361464905"
+  },
+  {
+    "id": "cb-6c616fd3d397a0",
+    "name": "Bombeiros Voluntários de Oliveira do Bairro",
+    "address": "Estrada Nacional 235, Apartado 106, 3770-909 Oliveira do Bairro",
+    "phone": "234740377",
+    "latitude": 40.520713,
+    "longitude": -8.502017,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-6d10e712e80498",
+    "name": "Bombeiros Voluntários de Canha",
+    "address": "Rua António Sérgio - Bairro Almansor, 2985-001 Canha",
+    "phone": "265897956",
+    "latitude": 38.767781,
+    "longitude": -8.631171,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-6d51122026c828",
+    "name": "Bombeiros Voluntários de Vila Viçosa",
+    "address": "Avenida Bombeiros Voluntários de Vila Viçosa - Zona Industrial, 7160-292 Vila Viçosa",
+    "phone": "268889160",
+    "latitude": 38.768873,
+    "longitude": -7.416496,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-6e266a5ba27dba",
+    "name": "Bombeiros Voluntários de Óbidos",
+    "address": "Estrada Nacional 8, Senhor da Pedra, 2510-102 Óbidos",
+    "phone": "262959144",
+    "latitude": 39.365017,
+    "longitude": -9.148348,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-6e776986b9e18c",
+    "name": "Bombeiros – Algés",
+    "address": "Oeiras",
+    "phone": "214103042",
+    "latitude": 38.707924,
+    "longitude": -9.224644,
+    "source": "https://bombeirospinhalnovo.com/contatos-corporacoes-entre-rios-mondego-e-tejo-distrito-lisboa/",
+    "coordinateSource": "https://www.openstreetmap.org/way/927377675"
+  },
+  {
+    "id": "cb-6f76fe4482960e",
+    "name": "Bombeiros – Torres Vedras",
+    "address": "Torres Vedras",
+    "phone": "261327150",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://bvtorresvedras.pt/corpo-de-bombeiros/"
+  },
+  {
+    "id": "cb-71ab0e406264eb",
+    "name": "Bombeiros Voluntários das Caldas da Rainha",
+    "address": "Rua 31 de Janeiro, 2500-118 Caldas da Rainha",
+    "phone": "262840552",
+    "latitude": 39.410182,
+    "longitude": -9.137158,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-7398d2a15ffd0b",
+    "name": "Bombeiros Voluntários de Leça do Balio",
+    "address": "Rua dos Bombeiros Voluntários, 4465-595 Leça do Balio LEÇA DO BALIO",
+    "phone": "220192223",
+    "latitude": 41.211671,
+    "longitude": -8.632955,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-73ca0a9fcd6e47",
+    "name": "Bombeiros Voluntários Argus de Arganil",
+    "address": "Avenida dos Bombeiros Voluntários Argus, 14, 3300-416 Arganil",
+    "phone": "235202122",
+    "latitude": 40.219061,
+    "longitude": -8.054817,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-73fb8e9dcb5628",
+    "name": "Bombeiros Voluntários de Tarouca",
+    "address": "Avenida dos Bombeiros Voluntários, 3610-019 Tarouca",
+    "phone": "254677500",
+    "latitude": 41.01833,
+    "longitude": -7.77806,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-741e3d3bb3c7a8",
+    "name": "Bombeiros Voluntários de Canas de Senhorim",
+    "address": "Nelas",
+    "phone": "232671272",
+    "latitude": 40.502337,
+    "longitude": -7.903055,
+    "source": "https://www.cm-nelas.pt/viver/protecao-civil/",
+    "coordinateSource": "https://www.openstreetmap.org/way/213880333"
+  },
+  {
+    "id": "cb-74dfcc394b8335",
+    "name": "Bombeiros Voluntários da Trafaria",
+    "address": "Praceta dos Bombeiros Voluntários da Trafaria, 2825-845 Trafaria",
+    "phone": "212950093",
+    "latitude": 38.669873,
+    "longitude": -9.23139,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-7575b1f3e4de22",
+    "name": "Bombeiros Voluntários de Montemor-o-Velho",
+    "address": "Avenida dos Bombeiros Voluntários",
+    "phone": "239687110",
+    "latitude": 40.178165,
+    "longitude": -8.67809,
+    "source": "https://www.bombeiroscoimbra.pt/federadas",
+    "coordinateSource": "https://www.openstreetmap.org/way/1493225296"
+  },
+  {
+    "id": "cb-7591a118ecf016",
+    "name": "Corpo de Bombeiros de Vila Franca do Campo",
+    "address": "Avenida do Bombeiros Voluntários São Pedro 9680-102 VILA FRANCA DO CAMPO",
+    "phone": "296539900",
+    "latitude": 37.716671,
+    "longitude": -25.446541,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/171152476"
+  },
+  {
+    "id": "cb-771ecae3c981e1",
+    "name": "Bombeiros Voluntários de Viatodos",
+    "address": "Barcelos",
+    "phone": "252960800",
+    "latitude": 41.44693,
+    "longitude": -8.566459,
+    "source": "https://bombeirosviatodos.pt/noticias/visita-presidente-cm-barcelos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1493506592"
+  },
+  {
+    "id": "cb-77784aa4a46987",
+    "name": "Bombeiros Voluntários de Izeda",
+    "address": "Bragança",
+    "phone": "273959222",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://www.cm-braganca.pt/cmbraganca2020/uploads/writer_file/document/733/Riscos_Naturais_e_tecnol_gicos.pdf"
+  },
+  {
+    "id": "cb-77e12cf4b5a7b6",
+    "name": "Bombeiros Alcácer do Sal",
+    "address": "Alcácer do Sal",
+    "phone": "265610202",
+    "latitude": 38.379775,
+    "longitude": -8.5212,
+    "source": "https://bombeirospinhalnovo.com/contatos-outras-corporacoes-sul-tejo/",
+    "coordinateSource": "https://www.openstreetmap.org/node/1556014733"
+  },
+  {
+    "id": "cb-78b879fefbab75",
+    "name": "Bombeiros de Torrão",
+    "address": "Rua 5 de Outubro, 13, 7595-111 Torrão",
+    "phone": "265669877",
+    "latitude": 38.293211,
+    "longitude": -8.222549,
+    "source": "https://cm-alcacerdosal.pt/municipio/viver-em-alcacer/protecao-civil/contactos-e-avisos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/198142588"
+  },
+  {
+    "id": "cb-78b899d49f639b",
+    "name": "Bombeiros de Pataias",
+    "address": "Pataias",
+    "phone": "244587240",
+    "latitude": 39.664875,
+    "longitude": -9.008623,
+    "source": "https://ufpm.pt/freguesia/associacoes/80589/associacao-humanitaria-dos-bombeiros-voluntarios-de-pataias",
+    "coordinateSource": "https://www.openstreetmap.org/way/460834064"
+  },
+  {
+    "id": "cb-791a895b8d4382",
+    "name": "Bombeiros Voluntários de Cuba",
+    "address": "Cuba",
+    "phone": "284419060",
+    "latitude": 38.169722,
+    "longitude": -7.893464,
+    "source": "https://jf-vilaruiva.pt/contactos-uteis/",
+    "coordinateSource": "https://www.openstreetmap.org/way/115028098"
+  },
+  {
+    "id": "cb-7983f610d0765e",
+    "name": "Bombeiros Voluntários Torre de Dona Chama",
+    "address": "Rua dos Bombeiros Voluntários, 5385-121 Torre de Dona Chama",
+    "phone": "278318140",
+    "latitude": 41.658197,
+    "longitude": -7.120852,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-799a129720d423",
+    "name": "Associação Humanitária dos Bombeiros Voluntários de Ferreira do Zêzere",
+    "address": "",
+    "phone": "249361170",
+    "latitude": 39.691499,
+    "longitude": -8.288983,
+    "source": "https://cm-ferreiradozezere.pt/index.php?id=57&option=com_attachments&task=download",
+    "coordinateSource": "https://www.openstreetmap.org/node/3103600130"
+  },
+  {
+    "id": "cb-7a4f73412ac571",
+    "name": "Bombeiros Voluntários de Bragança",
+    "address": "Rua Doutor Manuel Bento, 2, 5300-262 Bragança",
+    "phone": "273300210",
+    "latitude": 41.80874,
+    "longitude": -6.766191,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-7b42a77f5f5950",
+    "name": "Bombeiros Voluntários de Gondomar",
+    "address": "Rua 5 de Outubro, 68, 4420-086 S. Cosme",
+    "phone": "224830001",
+    "latitude": 41.142323,
+    "longitude": -8.533472,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-7c00459775d2fa",
+    "name": "Bombeiros Voluntários de Vendas Novas",
+    "address": "Largo dos Bombeiros Voluntários, 5, 7080-094 Vendas Novas",
+    "phone": "265807170",
+    "latitude": 38.67639,
+    "longitude": -8.45778,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-7c00fbc56837ad",
+    "name": "Bombeiros Voluntários do Bombarral",
+    "address": "Praça da República, 2540-041 Bombarral",
+    "phone": "262601601",
+    "latitude": 39.269188,
+    "longitude": -9.158242,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-7c09d28dc29c00",
+    "name": "Bombeiros Voluntários de Fão",
+    "address": "Largo Avelino Pires Carneiro, 4740-328 Fão",
+    "phone": "253969800",
+    "latitude": 41.514115,
+    "longitude": -8.771845,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-7cf58809860264",
+    "name": "Corpo de Bombeiros de Santa Maria",
+    "address": "Rua Flor da Rosa Baixa, 9580-477 VILA DO PORTO",
+    "phone": "296820220",
+    "latitude": 36.963396,
+    "longitude": -25.134323,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/944571052"
+  },
+  {
+    "id": "cb-8001ddf36b55d0",
+    "name": "Bombeiros Municipais de Tavira",
+    "address": "Largo do Cano, 8800-389 Tavira TAVIRA (SANTIAGO)",
+    "phone": "281322122",
+    "latitude": 37.12506,
+    "longitude": -7.654703,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-803ad87676511d",
+    "name": "Bombeiros Voluntários de São Martinho do Porto",
+    "address": "Rua dos Bombeiros Voluntários, 2460-654 São Martinho do Porto",
+    "phone": "262985105",
+    "latitude": 39.51503,
+    "longitude": -9.130845,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-808f496b813f3d",
+    "name": "Bombeiros de Barcelos",
+    "address": "Av. Dr. Sidónio Pais, 67/77, 4754-909 Barcelos",
+    "phone": "253802050",
+    "latitude": 41.532121,
+    "longitude": -8.611725,
+    "source": "https://www.bvbarcelos.pt/?zona=contactos",
+    "coordinateSource": "https://www.openstreetmap.org/way/104660725"
+  },
+  {
+    "id": "cb-80c3f5879af5f7",
+    "name": "Bombeiros Voluntários de Vagos",
+    "address": "Avenida Doutor Lúcio Vidal, 86, 3840-401 Vagos",
+    "phone": "234799750",
+    "latitude": 40.552748,
+    "longitude": -8.679153,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-80c75d0e515ac9",
+    "name": "Bombeiros Voluntários de Ermesinde",
+    "address": "Rua 5 de Outubro, 1002, 4445-310 Ermesinde",
+    "phone": "229710029",
+    "latitude": 41.217356,
+    "longitude": -8.549984,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-80f4b7040e0f38",
+    "name": "Bombeiros Voluntários de Pinhel",
+    "address": "Pinhel",
+    "phone": "271412211",
+    "latitude": 40.772851,
+    "longitude": -7.065929,
+    "source": "https://www.jf-alvercadabeira.pt/contactos.php",
+    "coordinateSource": "https://www.openstreetmap.org/way/230857626"
+  },
+  {
+    "id": "cb-81925bfeab2cba",
+    "name": "Bombeiros Voluntários de Albergaria-a-Velha",
+    "address": "Arruamento H - Zona Industrial de Albergaria-a-Velha, 3850-909 Albergaria-a-Velha",
+    "phone": "234529112",
+    "latitude": 40.705159,
+    "longitude": -8.491693,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-81b3a21f5c5321",
+    "name": "Bombeiros Voluntários da Benedita",
+    "address": "Avenida Padre Inácio Antunes, 2475-102 Benedita",
+    "phone": "262925500",
+    "latitude": 39.424381,
+    "longitude": -8.971766,
+    "source": "https://bombeirospinhalnovo.com/111_contatos-outras-corporacoes-entre-rios-mondego-e-tejo/",
+    "coordinateSource": "https://www.openstreetmap.org/way/302585049"
+  },
+  {
+    "id": "cb-824c247f2a8ef3",
+    "name": "Bombeiros Voluntários de Belmonte",
+    "address": "Rua dos Bombeiros Voluntários, 9, 6250-056 Belmonte",
+    "phone": "275910090",
+    "latitude": 40.360529,
+    "longitude": -7.350472,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-82de969ab66596",
+    "name": "Bombeiros Voluntários de Barcarena",
+    "address": "",
+    "phone": "214213900",
+    "latitude": 38.732236,
+    "longitude": -9.277675,
+    "source": "https://bombeirospinhalnovo.com/contatos-corporacoes-entre-rios-mondego-e-tejo-distrito-lisboa/",
+    "coordinateSource": "https://www.openstreetmap.org/way/290566980"
+  },
+  {
+    "id": "cb-84af9c50dd850d",
+    "name": "Bombeiros Voluntários de Ovar",
+    "address": "Rua Doutor Manuel Arala, 151, 3880-206 Ovar",
+    "phone": "256572122",
+    "latitude": 40.86026,
+    "longitude": -8.632852,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-84ffebe8425e32",
+    "name": "Bombeiros Voluntários de Arruda dos Vinhos",
+    "address": "Arruda dos Vinhos",
+    "phone": "263975114",
+    "latitude": 38.981042,
+    "longitude": -9.081376,
+    "source": "https://www.bv-arruda.pt/",
+    "coordinateSource": "https://www.openstreetmap.org/way/364672665"
+  },
+  {
+    "id": "cb-850ad980b88d52",
+    "name": "Bombeiros Voluntários de Idanha-a-Nova",
+    "address": "Largo de Santo António, 6060-171 Idanha-a-Nova",
+    "phone": "277202456",
+    "latitude": 39.921923,
+    "longitude": -7.241002,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-852ffa6a4a0e8a",
+    "name": "Bombeiros Sapadores de Viana do Castelo",
+    "address": "Viana do Castelo",
+    "phone": "258840400",
+    "latitude": 41.705198,
+    "longitude": -8.816022,
+    "source": "https://ambiente.cm-viana-castelo.pt/index.php/noticias/detail/municipio-de-viana-do-castelo-apela-a-adocao-de-comportamentos-preventivos-face-ao-aumento-do-perigo-de-incendio-rural",
+    "coordinateSource": "https://www.openstreetmap.org/way/1198488178"
+  },
+  {
+    "id": "cb-855c47348b8dc8",
+    "name": "Bombeiros Voluntários de Barrancos",
+    "address": "Barrancos",
+    "phone": "285950100",
+    "latitude": 38.13288,
+    "longitude": -6.982398,
+    "source": "https://bvbarrancos.pt/?page_id=285",
+    "coordinateSource": "https://www.openstreetmap.org/way/1359328368"
+  },
+  {
+    "id": "cb-85fa535f47d362",
+    "name": "Bombeiros Voluntários da Marinha Grande",
+    "address": "Rua dos Bombeiros Voluntários, 2430-237",
+    "phone": "244575110",
+    "latitude": 39.748352,
+    "longitude": -8.933438,
+    "source": "https://bombeirospinhalnovo.com/111_contatos-outras-corporacoes-entre-rios-mondego-e-tejo/",
+    "coordinateSource": "https://www.openstreetmap.org/way/203132606"
+  },
+  {
+    "id": "cb-87c1061a050311",
+    "name": "Bombeiros Voluntários de Vila Nova de Milfontes",
+    "address": "7645-285 Vila Nova de Milfontes",
+    "phone": "283996620",
+    "latitude": 37.730644,
+    "longitude": -8.780149,
+    "source": "https://www.cm-odemira.pt/cmodemira/uploads/document/file/15927/manual_de_acolhimento_ao_cidadao_migrante_em_odemira__versao_em_portugues_.pdf#page=51",
+    "coordinateSource": "https://www.openstreetmap.org/way/1420217765"
+  },
+  {
+    "id": "cb-88eacbfc684a49",
+    "name": "Bombeiros Voluntários de São Pedro de Sintra",
+    "address": "Sintra",
+    "phone": "219249600",
+    "latitude": 38.782613,
+    "longitude": -9.37544,
+    "source": "https://jf-riodemouro.pt/associacoes/",
+    "coordinateSource": "https://www.openstreetmap.org/node/2007371853"
+  },
+  {
+    "id": "cb-89ca92daf91a42",
+    "name": "Bombeiros Voluntários de Santa Marta de Penaguião",
+    "address": "Avenida 25 de Abril, 5030-464 Santa Marta de Penaguião",
+    "phone": "254821180",
+    "latitude": 41.2098,
+    "longitude": -7.78301,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-89eb34a4cf10a0",
+    "name": "Bombeiros Voluntários dos Carvalhos",
+    "address": "Avenida Doutor Moreira de Sousa, 97, 4415-383 Carvalhos",
+    "phone": "227842140",
+    "latitude": 41.072487,
+    "longitude": -8.578417,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-8a2a063b263b8f",
+    "name": "Bombeiros Voluntários de Oleiros",
+    "address": "Rua dos Bombeiros Voluntários, 6160-404 Oleiros",
+    "phone": "272680170",
+    "latitude": 39.920089,
+    "longitude": -7.912721,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-8a568115e282f4",
+    "name": "Bombeiros Voluntários de Estremoz",
+    "address": "Avenida Doutor Marques Crespo, 7100-101 Estremoz",
+    "phone": "268337360",
+    "latitude": 38.839739,
+    "longitude": -7.585039,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-8a58425151a9c4",
+    "name": "Bombeiros Voluntários Figueirenses",
+    "address": "Rua Cónego Patrício, 101, 6440-121 Figueira de Castelo Rodrigo",
+    "phone": "271312405",
+    "latitude": 40.898188,
+    "longitude": -6.965081,
+    "source": "https://www.cm-fcr.pt/residir-2/contactos-uteis/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1420215040"
+  },
+  {
+    "id": "cb-8b0467f2ee8233",
+    "name": "Bombeiros Voluntários de Amarante",
+    "address": "Avenida 1º de Maio, 1510, 4600-013 Amarante",
+    "phone": "255432115",
+    "latitude": 41.272572,
+    "longitude": -8.081071,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-8b72d4ccf5c581",
+    "name": "Bombeiros Voluntários de Valongo",
+    "address": "Avenida 5 de Outubro, 4440-503 Valongo",
+    "phone": "224220002",
+    "latitude": 41.190384,
+    "longitude": -8.498329,
+    "source": "https://www.cm-valongo.pt/cmvalongo/uploads/writer_file/document/6847/949_19_map_pavilhao2sobrado_pe.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/156513653"
+  },
+  {
+    "id": "cb-8d9c5fdcf2c3f8",
+    "name": "Bombeiros Voluntários de Lamego",
+    "address": "Rua Dos Bombeiros Voluntários, 5100 Lamego (Almacave e Sé)",
+    "phone": "254609122",
+    "latitude": 41.096954,
+    "longitude": -7.812435,
+    "source": "https://www.jf-ferreirim.pt/pt_pt/utils",
+    "coordinateSource": "https://www.openstreetmap.org/way/1071019106"
+  },
+  {
+    "id": "cb-8dbf1793f51fa2",
+    "name": "Bombeiros Voluntários Portuenses",
+    "address": "Rua das Cruzes, 580, 4100-191 Porto",
+    "phone": "226151806",
+    "latitude": 41.171045,
+    "longitude": -8.641763,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-8dc9554d43fdea",
+    "name": "Bombeiros Voluntários de Mação",
+    "address": "Largo dos Bombeiros Voluntários, 6120-732 Mação",
+    "phone": "241519000",
+    "latitude": 39.55259,
+    "longitude": -7.989145,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-8dca7c72c7e1e5",
+    "name": "Bombeiros Voluntários de Vila Real de Santo António",
+    "address": "Rua Doutor Francisco Sá Carneiro, 8900-307 Vila Real de Santo António",
+    "phone": "281512777",
+    "latitude": 37.191512,
+    "longitude": -7.420967,
+    "source": "https://bvaljezur.wordpress.com/contatos-corporacoes-sul-tejo/",
+    "coordinateSource": "https://www.openstreetmap.org/way/316792752"
+  },
+  {
+    "id": "cb-8e753a0db277f7",
+    "name": "Bombeiros Voluntários de Redondo",
+    "address": "Largo dos Bombeiros Voluntários",
+    "phone": "266989140",
+    "latitude": 38.649512,
+    "longitude": -7.547689,
+    "source": "https://www.cm-redondo.pt/servicos/protecao-civil/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1025974965"
+  },
+  {
+    "id": "cb-8eb3a161aa09d4",
+    "name": "Bombeiros Voluntários de Valadares",
+    "address": "Largo António Pereira Tamanco, 140, 4405-536 Vila Nova de Gaia",
+    "phone": "227112136",
+    "latitude": 41.095072,
+    "longitude": -8.637082,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-8ec521f38d09f0",
+    "name": "Bombeiros Voluntários da Covilhã",
+    "address": "Rua Doutor Júlio Maria Costa, 6200-130 Covilhã",
+    "phone": "275310310",
+    "latitude": 40.28373,
+    "longitude": -7.5063,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-8f7f467b04e588",
+    "name": "Bombeiros Voluntários da Areosa - Rio Tinto",
+    "address": "Rua dos Marques, 4435-466 Rio Tinto",
+    "phone": "229732009",
+    "latitude": 41.180631,
+    "longitude": -8.5628,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-8f9d9d5a801052",
+    "name": "Bombeiros Voluntários de Mesão Frio",
+    "address": "Rua de Santo António, 5040-353 Mesão Frio",
+    "phone": "254892222",
+    "latitude": 41.157655,
+    "longitude": -7.8921,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-8fa3463b0300ce",
+    "name": "Bombeiros Voluntários de Mora",
+    "address": "Mora",
+    "phone": "266409102",
+    "latitude": 38.944223,
+    "longitude": -8.163989,
+    "source": "https://www.cm-mora.pt/wp-content/uploads/2021/06/CADERNO-III-POM-2021.pdf#page=15",
+    "coordinateSource": "https://www.openstreetmap.org/way/956412426"
+  },
+  {
+    "id": "cb-8fec92967d23ba",
+    "name": "Bombeiros de Machico",
+    "address": "Machico",
+    "phone": "291965183",
+    "latitude": 32.729468,
+    "longitude": -16.775736,
+    "source": "https://www.madeira.gov.pt/drt/Estrutura/DRT/ContactosUteis",
+    "coordinateSource": "https://www.openstreetmap.org/way/168570482"
+  },
+  {
+    "id": "cb-8ff4dc3db573d4",
+    "name": "Bombeiros Voluntários de Terras de Bouro",
+    "address": "Avenida dos Bombeiros Voluntários, 4840-100 Terras de Bouro",
+    "phone": "253350112",
+    "latitude": 41.717278,
+    "longitude": -8.310409,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-903f73b4c85188",
+    "name": "Bombeiros Voluntários de Minde",
+    "address": "Largo dos Bombeiros, 70",
+    "phone": "249840122",
+    "latitude": 39.515429,
+    "longitude": -8.686192,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-919a5f35f740af",
+    "name": "Bombeiros Voluntários de Benavente",
+    "address": "Benavente",
+    "phone": "263516122",
+    "latitude": 38.978757,
+    "longitude": -8.805892,
+    "source": "https://www.cm-benavente.pt/index.php/contactos-2/",
+    "coordinateSource": "https://www.openstreetmap.org/node/3156333490"
+  },
+  {
+    "id": "cb-93a342febe9eef",
+    "name": "Corpo de Bombeiros das Lajes do Pico",
+    "address": "Rua Santa Catarina 9930-172 Ribeira do Meio, Lajes do Pico",
+    "phone": "292679300",
+    "latitude": 38.40161,
+    "longitude": -28.254291,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/",
+    "coordinateSource": "https://www.openstreetmap.org/node/3266188493"
+  },
+  {
+    "id": "cb-9404b4a1588023",
+    "name": "Corpo de Bombeiros da Praia da Vitória",
+    "address": "Rua Comendador Francisco José Barcelos 9760-434 PRAIA DA VITÓRIA",
+    "phone": "295540220",
+    "latitude": 38.731126,
+    "longitude": -27.066291,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/195874923"
+  },
+  {
+    "id": "cb-944e7e7b7e401c",
+    "name": "Bombeiros Voluntários de Vila do Conde",
+    "address": "Rua Dom Sancho I, 4480-876 Vila do Conde",
+    "phone": "252640600",
+    "latitude": 41.365872,
+    "longitude": -8.740098,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-9483ccb47e0c72",
+    "name": "Bombeiros Voluntários de Moimenta da Beira",
+    "address": "Avenida São João, 1, 3620-307 Moimenta da Beira",
+    "phone": "254582153",
+    "latitude": 40.981606,
+    "longitude": -7.615612,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-94ea5bbc190b14",
+    "name": "Corpo de Bombeiros da Madalena",
+    "address": "Rua do Colégio, 54 9950-333 MADALENA",
+    "phone": "292628300",
+    "latitude": 38.535251,
+    "longitude": -28.504921,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/651587338"
+  },
+  {
+    "id": "cb-9521ab18ab5797",
+    "name": "Bombeiros Voluntários de Lousada",
+    "address": "Rua dos Bombeiros Voluntários, 52, 4620-652 Lousada",
+    "phone": "255912119",
+    "latitude": 41.276021,
+    "longitude": -8.282983,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-96bae30b16da88",
+    "name": "Bombeiros Voluntários de Cercal do Alentejo",
+    "address": "Rua Doutor Francisco Beja da Costa, 7555-136 Cercal do Alentejo",
+    "phone": "269948014",
+    "latitude": 37.796802,
+    "longitude": -8.673886,
+    "source": "https://ahbvcalentejo-pt.webnode.pt/contactos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/437261137"
+  },
+  {
+    "id": "cb-98785f49ff3b2a",
+    "name": "Corpo de Bombeiros de Ponta Delgada",
+    "address": "Rua de São Gonçalo, 230 9500-344 PONTA DELGADA",
+    "phone": "296301313",
+    "latitude": 37.751146,
+    "longitude": -25.655491,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/126087014"
+  },
+  {
+    "id": "cb-98cf8acd836bef",
+    "name": "Bombeiros de Paços de Ferreira",
+    "address": "Paços de Ferreira",
+    "phone": "255965339",
+    "latitude": 41.278924,
+    "longitude": -8.37842,
+    "source": "https://cm-pacosdeferreira.pt/2008/contactos-uteis",
+    "coordinateSource": "https://www.openstreetmap.org/way/210194330"
+  },
+  {
+    "id": "cb-991bc7e1747309",
+    "name": "Quartel dos Bombeiros Voluntários do Sabugal",
+    "address": "Sabugal",
+    "phone": "271753315",
+    "latitude": 40.358176,
+    "longitude": -7.076385,
+    "source": "https://www.cm-sabugal.pt/wp-content/uploads/2025/06/CADERNO-III.pdf#page=17",
+    "coordinateSource": "https://www.openstreetmap.org/way/1495797468"
+  },
+  {
+    "id": "cb-998316fc1658b2",
+    "name": "Bombeiros Voluntários de Portalegre",
+    "address": "Avenida da Estremadura Espanhola, 23, 7300-051 Portalegre",
+    "phone": "245307000",
+    "latitude": 39.283607,
+    "longitude": -7.431079,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-9a06c7ed245515",
+    "name": "Bombeiros Voluntários de Paredes",
+    "address": "Avenida dos Bombeiros Voluntários, 90, 4580-053 Paredes",
+    "phone": "255788788",
+    "latitude": 41.205943,
+    "longitude": -8.338038,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-9a5b77228a0ffe",
+    "name": "Bombeiros Voluntários de Baltar",
+    "address": "Avenida dos Bombeiros Voluntários, 1443, 4585-015 Baltar",
+    "phone": "224151632",
+    "latitude": 41.190898,
+    "longitude": -8.386341,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-9a77c40c507c82",
+    "name": "Corpo de Bombeiros de Angra do Heroísmo",
+    "address": "Praça Dr. Sousa Júnior 9700-070 ANGRA DO HEROÍSMO",
+    "phone": "295204110",
+    "latitude": 38.656918,
+    "longitude": -27.215031,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/648811235"
+  },
+  {
+    "id": "cb-9c09b6bbe84ee2",
+    "name": "Bombeiros Voluntários do Marco de Canaveses",
+    "address": "Avenida Gago Coutinho, 533, Apartado 98, 4630-206 Marco de Canaveses",
+    "phone": "255534115",
+    "latitude": 41.189907,
+    "longitude": -8.145178,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-9c0cc8b2c65f93",
+    "name": "Corpo de Bombeiros de Ribeira Grande",
+    "address": "Rua Eng. Arantes de Oliveira Ribeira Seca 9600-228 RIBEIRA GRANDE",
+    "phone": "296470100",
+    "latitude": 37.813796,
+    "longitude": -25.526957,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/445496504"
+  },
+  {
+    "id": "cb-9c387995a80150",
+    "name": "Bombeiros Municipais de Coruche",
+    "address": "R. da Vinha do Chapéu, 2100-027 Coruche",
+    "phone": "243610260",
+    "latitude": 38.956396,
+    "longitude": -8.541634,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-9d0df844318d6f",
+    "name": "Bombeiros Voluntários do Soito",
+    "address": "Rua das Eiras, 6320-652 Souto SBG",
+    "phone": "271601015",
+    "latitude": 40.355955,
+    "longitude": -6.955218,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-9d236ab2df1795",
+    "name": "Bombeiros Voluntários da Feira",
+    "address": "Rua Engenheiro Duarte Pacheco, 4520-225 Santa Maria da Feira",
+    "phone": "256377600",
+    "latitude": 40.930042,
+    "longitude": -8.542263,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-9d568862dd24d6",
+    "name": "Bombeiros Voluntários de Vieira do Minho",
+    "address": "Avenida dos Bombeiros, 30, 4850-154 Vieira do Minho",
+    "phone": "253647129",
+    "latitude": 41.63583,
+    "longitude": -8.15444,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-9dae54356c489e",
+    "name": "Bombeiros Voluntários de Murtosa",
+    "address": "Murtosa",
+    "phone": "234865666",
+    "latitude": 40.749522,
+    "longitude": -8.646291,
+    "source": "https://www.cm-murtosa.pt/cmmurtosa/uploads/document/file/1440/pmepc_murtosa_parteiv_seccaoiii.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/245003228"
+  },
+  {
+    "id": "cb-9dc43a8c040811",
+    "name": "Bombeiros Voluntários de Almeida",
+    "address": "Almeida",
+    "phone": "271574222",
+    "latitude": 40.72626,
+    "longitude": -6.904165,
+    "source": "https://www.cm-almeida.pt/proteccao-civil-municipal/",
+    "coordinateSource": "https://www.openstreetmap.org/node/13947709644"
+  },
+  {
+    "id": "cb-9fe3116578a37b",
+    "name": "Bombeiros Voluntários de Oliveira do Hospital",
+    "address": "Avenida Doutor Carlos Campos, 3400-058 Oliveira do Hospital",
+    "phone": "238604370",
+    "latitude": 40.362019,
+    "longitude": -7.859687,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-a013caa0d6de5e",
+    "name": "Bombeiros Voluntários de Cantanhede",
+    "address": "Rua dos Bombeiros Voluntários , 420, 3060-163 Cantanhede",
+    "phone": "231422462",
+    "latitude": 40.347623,
+    "longitude": -8.586305,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-a056a860861c90",
+    "name": "Bombeiros Voluntários de Ervedosa do Douro",
+    "address": "Bairro da Nossa Senhora do Socorro, 5130-067 Ervedosa do Douro",
+    "phone": "254423280",
+    "latitude": 41.167542,
+    "longitude": -7.47848,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-a0ab327d7801c8",
+    "name": "Bombeiros Voluntários de Baião",
+    "address": "Rua Camões, 4640-147 Baião",
+    "phone": "255541231",
+    "latitude": 41.15959,
+    "longitude": -8.038183,
+    "source": "https://cm-baiao.pt/docs/servicos/contactos-de-emergencia/",
+    "coordinateSource": "https://www.openstreetmap.org/way/451797871"
+  },
+  {
+    "id": "cb-a0e61c1ea610ed",
+    "name": "Bombeiros Voluntários Leça da Palmeira",
+    "address": "Matosinhos",
+    "phone": "229984190",
+    "latitude": 41.189307,
+    "longitude": -8.697036,
+    "source": "https://bvml.pt/contactos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/658592799"
+  },
+  {
+    "id": "cb-a0e728a9e76660",
+    "name": "Bombeiros Voluntários Celoricenses",
+    "address": "Avenida João Pinto Ribeiro, 513, 4890-221 Celorico de Basto",
+    "phone": "255321223",
+    "latitude": 41.386302,
+    "longitude": -8.000471,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-a15b7d3cadbe79",
+    "name": "Bombeiros Voluntários de Boticas",
+    "address": "Boticas",
+    "phone": "276415291",
+    "latitude": 41.689088,
+    "longitude": -7.664957,
+    "source": "https://www.cm-boticas.pt/docs/pmepc316.pdf#page=150",
+    "coordinateSource": "https://www.openstreetmap.org/way/1493510906"
+  },
+  {
+    "id": "cb-a185948ac6e45f",
+    "name": "Bombeiros Voluntários de Alcobaça",
+    "address": "Rua Luís de Camões, 2460-014 Alcobaça",
+    "phone": "262505300",
+    "latitude": 39.554849,
+    "longitude": -8.977309,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-a18746791f17b4",
+    "name": "Corpo de Bombeiros de Olhão",
+    "address": "Olhão",
+    "phone": "289710000",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://bombeirospinhalnovo.com/contatos-outras-corporacoes-sul-tejo/"
+  },
+  {
+    "id": "cb-a28ba0d4de66bd",
+    "name": "Bombeiros Voluntários de Alijó",
+    "address": "Rua 25 de Abril, 5070-011 Alijó",
+    "phone": "259959345",
+    "latitude": 41.275556,
+    "longitude": -7.476389,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-a2db181258b118",
+    "name": "Bombeiros Voluntários do Barreiro Corpo de Salvação Pública",
+    "address": "Avenida Escola dos Fuzileiros Navais, 2D, 2830-148 Barreiro",
+    "phone": "212073062",
+    "latitude": 38.649722,
+    "longitude": -9.063889,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-a344feb3f93e1a",
+    "name": "Corpo Voluntário de Salvação Pública de São Pedro do Sul",
+    "address": "Rua Bandeira de Melo, 3660-530 São Pedro do Sul",
+    "phone": "232711115",
+    "latitude": 40.759871,
+    "longitude": -8.061589,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-a38fec90f233cd",
+    "name": "Bombeiros Voluntários de Vouzela",
+    "address": "Rua dos Bombeiros Voluntários 22, 3670-277 Vouzela",
+    "phone": "232772096",
+    "latitude": 40.722578,
+    "longitude": -8.108648,
+    "source": "https://www.cm-vouzela.pt/viver/pelouro-de-desporto/associativismo/associacoes/outras-associacoes/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1420214309"
+  },
+  {
+    "id": "cb-a45eb08df6ffff",
+    "name": "Bombeiros Voluntários de Alcochete",
+    "address": "Rua do Salineiro, 2890-106 Alcochete",
+    "phone": "212340229",
+    "latitude": 38.749028,
+    "longitude": -8.964581,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-a48fc3a47b62df",
+    "name": "Bombeiros Voluntários de Vila Real de Santo António",
+    "address": "Rua Francisco Sá Carneiro, 8900-307 Vila Real de Santo António",
+    "phone": "281543471",
+    "latitude": 37.191898,
+    "longitude": -7.420554,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-a4b09c006fed8f",
+    "name": "Bombeiros Voluntários de Trancoso",
+    "address": "Rua dos Bombeiros Voluntários, 6420-029 Trancoso",
+    "phone": "271811218",
+    "latitude": 40.76361,
+    "longitude": -7.35167,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-a4c1707feabe6a",
+    "name": "Bombeiros Voluntários de Vinhais",
+    "address": "Rua dos Frades 5, 5320-331 Vinhais",
+    "phone": "273770250",
+    "latitude": 41.831636,
+    "longitude": -7.008324,
+    "source": "https://www.cm-vinhais.pt/uploads/document/file/532/_via_augusta_xvii_vinhais.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/266084249"
+  },
+  {
+    "id": "cb-a525e9793ce2a8",
+    "name": "Bombeiros Volutários de Mêda",
+    "address": "Meda",
+    "phone": "279882115",
+    "latitude": 40.967726,
+    "longitude": -7.261549,
+    "source": "https://www.cm-meda.pt/viver-aqui/movimento-associativo/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1272107732"
+  },
+  {
+    "id": "cb-a5d36846a238c6",
+    "name": "Bombeiros Voluntários de Torre de Moncorvo",
+    "address": "Torre de Moncorvo",
+    "phone": "279200200",
+    "latitude": 41.175078,
+    "longitude": -7.05459,
+    "source": "https://www.cm-moncorvo.pt/cmtorremoncorvo/uploads/writer_file/document/569/autoprotecao_de_pessoas_e_bens_panfleto.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/108280532"
+  },
+  {
+    "id": "cb-a626f71da398fc",
+    "name": "Bombeiros Voluntários de Maceira",
+    "address": "Rua de Leiria, 2405-018",
+    "phone": "244770006",
+    "latitude": 39.684915,
+    "longitude": -8.887297,
+    "source": "https://bombeirospinhalnovo.com/111_contatos-outras-corporacoes-entre-rios-mondego-e-tejo/",
+    "coordinateSource": "https://www.openstreetmap.org/way/138323270"
+  },
+  {
+    "id": "cb-a6a764578b924a",
+    "name": "Bombeiros Voluntários de Anadia",
+    "address": "Largo dos Bombeiros Voluntários, 3780-907 Anadia",
+    "phone": "231512122",
+    "latitude": 40.445413,
+    "longitude": -8.436377,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-a6fba8daab4d3b",
+    "name": "Bombeiros Voluntários do Crato",
+    "address": "Estrada Nacional n.º 245, 7430-122 Crato CRATO E MARTIRES",
+    "phone": "245990030",
+    "latitude": 39.28687,
+    "longitude": -7.647644,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-a92fca288c9b80",
+    "name": "Bombeiros Voluntários de Vila Praia de Âncora",
+    "address": "Rua 5 de Outubro, 97, 4910-490 Caminha",
+    "phone": "258911125",
+    "latitude": 41.815208,
+    "longitude": -8.864926,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-aac0b44353acda",
+    "name": "Bombeiros Voluntários de Porto de Mós",
+    "address": "Avenida da Liberdade, 2480-336 Porto de Mós",
+    "phone": "244491115",
+    "latitude": 39.600911,
+    "longitude": -8.818191,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-abddfa6c4ccac3",
+    "name": "Bombeiros Voluntário de Penedono",
+    "address": "Avenida Adriano Almeida, 3630-225 Penedono",
+    "phone": "254504120",
+    "latitude": 40.986389,
+    "longitude": -7.394167,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-abf766e3609a9b",
+    "name": "Bombeiros Voluntários de Ferreira do Alentejo",
+    "address": "Largo dos Bombeiros Voluntários, 14, 7900-568 Ferreira do Alentejo",
+    "phone": "284738820",
+    "latitude": 38.059493,
+    "longitude": -8.120179,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ad0965e3ad2506",
+    "name": "Bombeiros Voluntários de São Martinho do Porto",
+    "address": "Rua dos Bombeiros Voluntários 3C, 2460-654",
+    "phone": "262985102",
+    "latitude": 39.515172,
+    "longitude": -9.130869,
+    "source": "https://bombeirosvsmp.wordpress.com/contactos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1026186146"
+  },
+  {
+    "id": "cb-ad56f8f76ca02d",
+    "name": "Bombeiros Voluntários da Nazaré",
+    "address": "13, 2450-082",
+    "phone": "262561300",
+    "latitude": 39.600666,
+    "longitude": -9.067964,
+    "source": "https://www.cm-nazare.pt/cmnazare/uploads/document/file/14088/guia_de_recursos_nazarev2_0_pdf.pdf#page=23",
+    "coordinateSource": "https://www.openstreetmap.org/way/413389526"
+  },
+  {
+    "id": "cb-aefffce5ed3d5b",
+    "name": "Bombeiros Novos de Aveiro",
+    "address": "Largo Capitão Maia Magalhães (Vera Cruz), 3800-124 Aveiro",
+    "phone": "234422333",
+    "latitude": 40.643888,
+    "longitude": -8.651943,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-afe80af2575b9e",
+    "name": "Bombeiros Voluntários de Estarreja",
+    "address": "Rua Desembargador Oliveira Pinto, 22, 3860-363 Estarreja",
+    "phone": "234842303",
+    "latitude": 40.760886,
+    "longitude": -8.572711,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-b0d537da318529",
+    "name": "Bombeiros Voluntários de Fafe",
+    "address": "Avenida do Brasil, 4820-121 Fafe",
+    "phone": "253598111",
+    "latitude": 41.446724,
+    "longitude": -8.176122,
+    "source": "https://www.jf-fornelos.pt/ficheiros/fic26_1704296898.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/90646600"
+  },
+  {
+    "id": "cb-b104c9b9325ca5",
+    "name": "Bombeiros Municipais de Loulé",
+    "address": "Rua Humberto Pacheco, 14, 8100-735 Loulé",
+    "phone": "289400560",
+    "latitude": 37.131693,
+    "longitude": -8.031919,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-b1e2a99a24fd23",
+    "name": "Bombeiros Voluntários de Viana do Castelo",
+    "address": "Rua dos Bombeiros, 4900-533 Viana do Castelo",
+    "phone": "258800840",
+    "latitude": 41.6952,
+    "longitude": -8.8295,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-b377e738429631",
+    "name": "Bombeiros Voluntários Linda-A-Pastora",
+    "address": "",
+    "phone": "214171286",
+    "latitude": 38.715175,
+    "longitude": -9.255745,
+    "source": "https://www.ahbvlp.pt/bombeiros",
+    "coordinateSource": "https://www.openstreetmap.org/way/1110887702"
+  },
+  {
+    "id": "cb-b3b833be4457c2",
+    "name": "Bombeiros de Samora Correia",
+    "address": "Av. do Século, 2135-190 Samora Correia",
+    "phone": "263651115",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://www.cm-benavente.pt/index.php/contactos-2/"
+  },
+  {
+    "id": "cb-b3cfdd013bbe09",
+    "name": "Bombeiros Voluntários de Vale de Cambra",
+    "address": "Avenida da Zona Industrial 251",
+    "phone": "256423616",
+    "latitude": 40.852914,
+    "longitude": -8.411683,
+    "source": "https://www.cm-valedecambra.pt/pages/556",
+    "coordinateSource": "https://www.openstreetmap.org/way/718893546"
+  },
+  {
+    "id": "cb-b443776cdbf913",
+    "name": "Bombeiros Voluntários de Monchique",
+    "address": "Estrada de Sabóia, 8550-426 Monchique",
+    "phone": "282910000",
+    "latitude": 37.319718,
+    "longitude": -8.55401,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-b5a270fa750ce9",
+    "name": "Bombeiros Voluntários de Fornos de Algodres",
+    "address": "Quintas da Vila, 6370-153 Fornos de Algodres",
+    "phone": "271700700",
+    "latitude": 40.625232,
+    "longitude": -7.534269,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-b62b13e5460820",
+    "name": "Bombeiros Voluntários de Nelas",
+    "address": "Rua António Lobo Antunes, 3520-082 Nelas",
+    "phone": "232941250",
+    "latitude": 40.530514,
+    "longitude": -7.86023,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-b63fd86e57eda6",
+    "name": "Bombeiros Voluntários de Alcoentre",
+    "address": "Largo Doutor Afonso Oliveira Guimarães, 2, 2065-010 Alcoentre",
+    "phone": "263480131",
+    "latitude": 39.206923,
+    "longitude": -8.958256,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-b81b24d8b623c3",
+    "name": "Bombeiros Voluntários de Vila Flor",
+    "address": "Rua Doutor Oliveira Salazar, 2",
+    "phone": "278518150",
+    "latitude": 41.308343,
+    "longitude": -7.153808,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-b856a7736002ca",
+    "name": "Bombeiros Voluntários de Alhandra",
+    "address": "",
+    "phone": "219500021",
+    "latitude": 38.925314,
+    "longitude": -9.007486,
+    "source": "https://www.cm-vfxira.pt/municipio/camara-municipal/protecao-civil/bombeiros",
+    "coordinateSource": "https://www.openstreetmap.org/way/390709998"
+  },
+  {
+    "id": "cb-b8a9fcab185181",
+    "name": "Bombeiros Voluntários de Sever do Vouga",
+    "address": "Sever do Vouga",
+    "phone": "234555738",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://www.cm-sever.pt/cmsever/uploads/writer_file/document/1954/informacaoutil_praiafluvial_2023_signed.pdf"
+  },
+  {
+    "id": "cb-b93fb569b0c1fa",
+    "name": "Bombeiros Sapadores de Braga",
+    "address": "Avenida do Estádio, 4700-441 Braga",
+    "phone": "253264077",
+    "latitude": 41.5688,
+    "longitude": -8.42734,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-b951e12c2af92e",
+    "name": "Bombeiros Volutários da Sertã",
+    "address": "Sertã",
+    "phone": "274600400",
+    "latitude": 39.81395,
+    "longitude": -8.091791,
+    "source": "https://bombeirospinhalnovo.com/111_contatos-outras-corporacoes-entre-rios-mondego-e-tejo/",
+    "coordinateSource": "https://www.openstreetmap.org/way/576287501"
+  },
+  {
+    "id": "cb-b9bc2f73856e53",
+    "name": "Bombeiros Voluntários de Coimbra",
+    "address": "Avenida Fernão de Magalhães, 179, 3000-176 Coimbra",
+    "phone": "239822323",
+    "latitude": 40.211152,
+    "longitude": -8.432435,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-b9f32c3e67bd7d",
+    "name": "Bombeiros Voluntários de Grândola",
+    "address": "Grândola",
+    "phone": "269498450",
+    "latitude": 38.180571,
+    "longitude": -8.574478,
+    "source": "https://www.cm-grandola.pt/noticia-73/aviso-a-populacao-bombeiros-mistos-de-grandola",
+    "coordinateSource": "https://www.openstreetmap.org/way/631978119"
+  },
+  {
+    "id": "cb-ba805feb1b37df",
+    "name": "Bombeiros Voluntários do Pinhão",
+    "address": "Urbanização Quinta Amarela, 1, 5085-038 Pinhão",
+    "phone": "254732494",
+    "latitude": 41.191569,
+    "longitude": -7.544099,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-bad0e9a19fa2a0",
+    "name": "Bombeiros Voluntários de Vila de Rei",
+    "address": "Rua dos Bombeiros Voluntários de Vila de Rei, 6110-172 Vila de Rei",
+    "phone": "274890030",
+    "latitude": 39.67724,
+    "longitude": -8.141958,
+    "source": "https://cm-viladerei.pt/index.php/avisos?catid=36&id=131%3Aassociacao-humanitaria-dos-bombeiros-voluntarios-de-vila-de-rei&view=article",
+    "coordinateSource": "https://www.openstreetmap.org/way/1114875004"
+  },
+  {
+    "id": "cb-bb4f030edda542",
+    "name": "Bombeiros Voluntários da Lixa",
+    "address": "Felgueiras",
+    "phone": "255491115",
+    "latitude": 41.328225,
+    "longitude": -8.150025,
+    "source": "https://jf-freixo-amarante.pt/servicos/voluntariado/13-site",
+    "coordinateSource": "https://www.openstreetmap.org/way/170364191"
+  },
+  {
+    "id": "cb-bb64c398864597",
+    "name": "Bombeiros Voluntários do Entroncamento",
+    "address": "Rua Brigadeiro Lino Dias Valente, 16, 2330-103 Entroncamento",
+    "phone": "249727474",
+    "latitude": 39.466015,
+    "longitude": -8.467488,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-bc21ac0b3c6d97",
+    "name": "Bombeiros Voluntários de Monforte",
+    "address": "Rua da Fonte de Chão, 7450-118 Monforte MONFORTE",
+    "phone": "245578180",
+    "latitude": 39.053078,
+    "longitude": -7.434028,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-bd00ff1ae83568",
+    "name": "Corpo de Bombeiros da Ilha Graciosa",
+    "address": "Rua Charco da Cruz 9880-308 SANTA CRUZ DA GRACIOSA",
+    "phone": "295730215",
+    "latitude": 39.087357,
+    "longitude": -28.022798,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/895625987"
+  },
+  {
+    "id": "cb-be131a17093363",
+    "name": "Bombeiros Voluntários de Alcoutim",
+    "address": "Avenida dos Bombeiros Voluntários de Alcoutim, 8970-088 Alcoutim",
+    "phone": "281540450",
+    "latitude": 37.468484,
+    "longitude": -7.474498,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-be72b2aec89774",
+    "name": "Bombeiros Voluntários de Ortigosa",
+    "address": "Rua Joaquim de Sousa, 1150, 2425-737 Ortigosa",
+    "phone": "244613700",
+    "latitude": 39.821389,
+    "longitude": -8.839444,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-bf0efd5359ae52",
+    "name": "Bombeiros Voluntários de Abrantes",
+    "address": "Abrantes",
+    "phone": "241360670",
+    "latitude": 39.468922,
+    "longitude": -8.206369,
+    "source": "https://bombeirospinhalnovo.com/111_contatos-outras-corporacoes-entre-rios-mondego-e-tejo/",
+    "coordinateSource": "https://www.openstreetmap.org/way/114846287"
+  },
+  {
+    "id": "cb-bfba6a44eb8898",
+    "name": "Bombeiros Municipais de Leiria",
+    "address": "Rua Tomar, 2410-186 Leiria",
+    "phone": "244814204",
+    "latitude": 39.741119,
+    "longitude": -8.800301,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-c00c1fbb2b7e5d",
+    "name": "Bombeiros Voluntários de Crestuma",
+    "address": "Rua Alto do Marão, 4415-727 Vila Nova de Gaia",
+    "phone": "227639395",
+    "latitude": 41.055094,
+    "longitude": -8.515997,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-c0243c1f6b5780",
+    "name": "Bombeiros Voluntários de Carnaxide",
+    "address": "",
+    "phone": "214180832",
+    "latitude": 38.728869,
+    "longitude": -9.237757,
+    "source": "https://www.bvcarnaxide.pt/forms/contactos",
+    "coordinateSource": "https://www.openstreetmap.org/way/1491972519"
+  },
+  {
+    "id": "cb-c0f3a7cf9bec82",
+    "name": "Bombeiros Voluntários de Cascais",
+    "address": "Cascais",
+    "phone": "214828400",
+    "latitude": 38.706306,
+    "longitude": -9.433182,
+    "source": "https://www.cm-cascais.pt/sites/default/files/anexos/gerais/new/guia_de_servicos_cmcbaixa_resolucao.pdf#page=53",
+    "coordinateSource": "https://www.openstreetmap.org/node/2407747646"
+  },
+  {
+    "id": "cb-c160b7df903116",
+    "name": "Corpo de Bombeiros da Ilha do Corvo",
+    "address": "Rua dos Moinhos 9980-032 CORVO",
+    "phone": "292596147",
+    "latitude": 39.670556,
+    "longitude": -31.113285,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/",
+    "coordinateSource": "https://www.openstreetmap.org/node/3877279673"
+  },
+  {
+    "id": "cb-c17154f04f25ae",
+    "name": "Bombeiros Voluntários Cabeceirenses",
+    "address": "Rua dos Bombeiros Voluntários, 65, 4860-350 Cabeceiras de Basto",
+    "phone": "253662133",
+    "latitude": 41.514044,
+    "longitude": -7.989641,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-c23630b1532d2b",
+    "name": "Bombeiros Voluntários de Alfândega da Fé",
+    "address": "",
+    "phone": "279462429",
+    "latitude": 41.344128,
+    "longitude": -6.959531,
+    "source": "https://www.cm-alfandegadafe.pt/cmalfandegadafe/uploads/writer_file/document/1202/POM_2015.pdf#page=7",
+    "coordinateSource": "https://www.openstreetmap.org/node/2931947905"
+  },
+  {
+    "id": "cb-c3c6df75914d8e",
+    "name": "Bombeiros da Calheta",
+    "address": "Calheta",
+    "phone": "291827204",
+    "latitude": 32.726674,
+    "longitude": -17.17141,
+    "source": "https://www.madeira.gov.pt/drt/Estrutura/DRT/ContactosUteis",
+    "coordinateSource": "https://www.openstreetmap.org/node/3815550678"
+  },
+  {
+    "id": "cb-c3df9b3b15ea1a",
+    "name": "Bombeiros Voluntários de Lagos",
+    "address": "Rua dos Bombeiros Voluntários de Lagos, 112, 8600-577 Lagos",
+    "phone": "282770790",
+    "latitude": 37.095972,
+    "longitude": -8.670454,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-c3f74335119724",
+    "name": "Bombeiros Voluntários de Gavião",
+    "address": "Rua Fonte Nova, 6040-134 Gavião",
+    "phone": "241632359",
+    "latitude": 39.460672,
+    "longitude": -7.93266,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-c6344f067f04aa",
+    "name": "Bombeiros Voluntários de Ourique",
+    "address": "Rua dos Bombeiros Voluntários de Ourique, 7670-262 Ourique",
+    "phone": "286510580",
+    "latitude": 37.652397,
+    "longitude": -8.227442,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-c6523aa1e2de73",
+    "name": "Companhia de Sapadores Bombeiros de Faro",
+    "address": "Avenida Cidade Hayward, 8005-333 Faro",
+    "phone": "289888000",
+    "latitude": 37.024788,
+    "longitude": -7.923776,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-c65576007e1e13",
+    "name": "Bombeiros Voluntários de Reguengos de Monsaraz",
+    "address": "Campo 25 de Abril, Reguengos de Monsaraz",
+    "phone": "266502228",
+    "latitude": 38.421278,
+    "longitude": -7.53584,
+    "source": "https://www.cm-reguengos-monsaraz.pt/wp-content/uploads/2021/08/POM_2021.pdf#page=11",
+    "coordinateSource": "https://www.openstreetmap.org/way/392432329"
+  },
+  {
+    "id": "cb-c7249ca8aed365",
+    "name": "Bombeiros Voluntários de Aveiro Velhos",
+    "address": "Rua Doutor Mário Sacramento",
+    "phone": "234377090",
+    "latitude": 40.631909,
+    "longitude": -8.648875,
+    "source": "https://www.cm-aveiro.pt/servicos/contactos-uteis",
+    "coordinateSource": "https://www.openstreetmap.org/way/138323750"
+  },
+  {
+    "id": "cb-c75fec5b0afb03",
+    "name": "Bombeiros Municipais da Lousã",
+    "address": "Avenida Dr. José Maria Cardoso, 12R, 3200-222 Lousã",
+    "phone": "239990530",
+    "latitude": 40.11406,
+    "longitude": -8.243857,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-c76474f1749f64",
+    "name": "Bombeiros Voluntários de Odivelas",
+    "address": "Odivelas",
+    "phone": "219348290",
+    "latitude": 38.786707,
+    "longitude": -9.177739,
+    "source": "https://www.cm-odivelas.pt/cmodivelas/uploads/writer_file/document/2999/guia_de_acolhimento___mandarim.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/359389346"
+  },
+  {
+    "id": "cb-c8be4efb0672c7",
+    "name": "Bombeiros Voluntários de Mangualde",
+    "address": "Rua da Lavandeira 7, 3530-283 Mangualde",
+    "phone": "232619610",
+    "latitude": 40.610762,
+    "longitude": -7.761145,
+    "source": "https://bombeirospinhalnovo.com/contatos-outras-corporacoes-entre-os-rios-douro-e-mondego/",
+    "coordinateSource": "https://www.openstreetmap.org/way/818059741"
+  },
+  {
+    "id": "cb-c8ea84368e44f1",
+    "name": "Corpo de Bombeiros de Santa Cruz das Flores",
+    "address": "Rua de São Pedro 9970-324 SANTA CRUZ DAS FLORES",
+    "phone": "292590030",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/"
+  },
+  {
+    "id": "cb-c9a53dfa4e11d7",
+    "name": "Bombeiros Voluntários de Fátima",
+    "address": "Avenida D. José A. Correia da Silva, 326-330, 2496-908 Fátima",
+    "phone": "249531200",
+    "latitude": 39.633212,
+    "longitude": -8.682015,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-cab3dc846cb2a5",
+    "name": "Bombeiros Voluntários de Borba",
+    "address": "Avenida dos Bombeiros Voluntários de Borba 1, 7150-101 Borba",
+    "phone": "268894492",
+    "latitude": 38.803307,
+    "longitude": -7.45421,
+    "source": "https://www.cm-borba.pt/visitante/como-chegar/contactos-uteis/",
+    "coordinateSource": "https://www.openstreetmap.org/way/612038288"
+  },
+  {
+    "id": "cb-cc161c1ed45a17",
+    "name": "Bombeiros Voluntários em São João da Madeira",
+    "address": "Rua Oliveira Figueiredo, Zona Industrial - Travessas, 3700 - 101 São João da Madeira",
+    "phone": "256837120",
+    "latitude": 40.908583,
+    "longitude": -8.47955,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ccbb35336100f7",
+    "name": "Bombeiros Voluntários de Vila das Aves",
+    "address": "Rua do Bombeiro Voluntário, 350, 4795-044 Aves AVES",
+    "phone": "252820700",
+    "latitude": 41.362285,
+    "longitude": -8.407246,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ccfaa68affb7bf",
+    "name": "Bombeiros Voluntários de Montalegre",
+    "address": "Montalegre",
+    "phone": "276512301",
+    "latitude": 41.82402,
+    "longitude": -7.787062,
+    "source": "https://www.cm-montalegre.pt/cmmontalegre/uploads/document/file/43/mapa_tur.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/133298077"
+  },
+  {
+    "id": "cb-cd2ed2acffc5c2",
+    "name": "Bombeiros Voluntários dos Estoris",
+    "address": "Avenida dos Bombeiros Voluntários. 89, 2765-202 Estoril",
+    "phone": "214659190",
+    "latitude": 38.704291,
+    "longitude": -9.39432,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ce974b19cdf6da",
+    "name": "Bombeiros Voluntários de Freamunde",
+    "address": "Rua Professor Albino de Matos, 40, Apartado 60, 4590 356 Freamunde",
+    "phone": "255879115",
+    "latitude": 41.286389,
+    "longitude": -8.344322,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ceaeeaa00ff435",
+    "name": "Bombeiros Voluntários Avisenses",
+    "address": "Rua do Cemitério Velho, 7480-133 Avis 242 412 155 AVIS",
+    "phone": "242412155",
+    "latitude": 39.05519,
+    "longitude": -7.894197,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-cf2d22856f7072",
+    "name": "Associação Humanitária Bombeiros Voluntários de Valença",
+    "address": "Rua Tenente Manuel Luiz Alves, 4930-748 Valença",
+    "phone": "251809000",
+    "latitude": 42.025206,
+    "longitude": -8.646851,
+    "source": "https://www.jf-vcca.pt/informacoes/contactos-gerais",
+    "coordinateSource": "https://www.openstreetmap.org/way/235142640"
+  },
+  {
+    "id": "cb-cf39f2d117c02f",
+    "name": "Bombeiros Voluntários de Vimioso",
+    "address": "Rua da Fonte Nova, 12, 5230-319 Vimioso",
+    "phone": "273512145",
+    "latitude": 41.584167,
+    "longitude": -6.526111,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-cfb026031e5564",
+    "name": "Corpo de Bombeiros de Velas",
+    "address": "Avenida do Livramento 9800-522 VELAS",
+    "phone": "295412115",
+    "latitude": 38.683177,
+    "longitude": -28.212234,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/",
+    "coordinateSource": "https://www.openstreetmap.org/node/615338678"
+  },
+  {
+    "id": "cb-cfd2c2fb15a2b0",
+    "name": "Bombeiros Voluntários de Sacavém",
+    "address": "Loures",
+    "phone": "219427914",
+    "latitude": 38.789145,
+    "longitude": -9.104355,
+    "source": "https://www.cm-loures.pt/media/pdf/PDF20250204102617737.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/1328557218"
+  },
+  {
+    "id": "cb-cffe09be468222",
+    "name": "Bombeiros Voluntários de Vizela",
+    "address": "Vizela",
+    "phone": "253489100",
+    "latitude": 41.376391,
+    "longitude": -8.31244,
+    "source": "https://www.bvvizela.pt/site/contactos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/120953337"
+  },
+  {
+    "id": "cb-cml-18",
+    "name": "RSB - 6ª Companhia - Marvila",
+    "address": "Rua Doutor Jose Espirito Santo, Marvila, 1900 Lisboa",
+    "phone": "218693966",
+    "latitude": 38.7524739949542,
+    "longitude": -9.10614420502319,
+    "source": "https://dados.gov.pt/datasets/bombeiros"
+  },
+  {
+    "id": "cb-cml-23",
+    "name": "RSB - 5 ª Companhia - Benfica",
+    "address": "Estrada de Benfica, 553, Benfica, 1500 Lisboa",
+    "phone": "217154556",
+    "latitude": 38.7501524450329,
+    "longitude": -9.19629769621921,
+    "source": "https://dados.gov.pt/datasets/bombeiros"
+  },
+  {
+    "id": "cb-cml-25",
+    "name": "RSB - 3ª Companhia - Alvalade",
+    "address": "Avenida Rio Janeiro, Alvalade, 1700 Lisboa",
+    "phone": "218490121",
+    "latitude": 38.7563855506974,
+    "longitude": -9.14045753483427,
+    "source": "https://dados.gov.pt/datasets/bombeiros"
+  },
+  {
+    "id": "cb-cml-26",
+    "name": "RSB - 4ª Companhia - Graça",
+    "address": "Largo Graca, Graça, 1100 Lisboa",
+    "phone": "218863738",
+    "latitude": 38.7168996217818,
+    "longitude": -9.12947382148943,
+    "source": "https://dados.gov.pt/datasets/bombeiros"
+  },
+  {
+    "id": "cb-cml-27",
+    "name": "RSB - 6ª Companhia - Encarnação",
+    "address": "Avenida Berlim, Olivais, 1800 Lisboa",
+    "phone": "218511123",
+    "latitude": 38.7700079851432,
+    "longitude": -9.1232978125048,
+    "source": "https://dados.gov.pt/datasets/bombeiros"
+  },
+  {
+    "id": "cb-cml-29",
+    "name": "RSB - 5ª Companhia - Monsanto",
+    "address": "Estrada das Oliveiras de Baixo, RSB, Benfica",
+    "phone": "213643218",
+    "latitude": 38.7264963840019,
+    "longitude": -9.1973295704123,
+    "source": "https://dados.gov.pt/datasets/bombeiros"
+  },
+  {
+    "id": "cb-cml-3",
+    "name": "RSB - 4ª Companhia – Defensores de Chaves",
+    "address": "Avenida Defensores Chaves, Arroios, 1000 Lisboa",
+    "phone": "213571221",
+    "latitude": 38.73320954021,
+    "longitude": -9.14243156597971,
+    "source": "https://dados.gov.pt/datasets/bombeiros"
+  },
+  {
+    "id": "cb-cml-32",
+    "name": "Bombeiros Voluntários - CBV Lisboa",
+    "address": "Largo Barao de Quintela N 7, Misericórdia, 1200 Lisboa",
+    "phone": "213460475",
+    "latitude": 38.7099436310201,
+    "longitude": -9.14333399489975,
+    "source": "https://dados.gov.pt/datasets/bombeiros"
+  },
+  {
+    "id": "cb-cml-33",
+    "name": "Bombeiros Voluntários - CBV Campo de Ourique",
+    "address": "Beco Fogueteiro, Campo de Ourique, 1300 Lisboa",
+    "phone": "213882691",
+    "latitude": 38.7219214476979,
+    "longitude": -9.16525805607205,
+    "source": "https://dados.gov.pt/datasets/bombeiros"
+  },
+  {
+    "id": "cb-cml-34",
+    "name": "Bombeiros Voluntários - CBV Cabo Ruivo",
+    "address": "Rua Montepuez N 1, Olivais, 1800 - 275 Lisboa",
+    "phone": "218533632",
+    "latitude": 38.7585507076877,
+    "longitude": -9.10933388941891,
+    "source": "https://dados.gov.pt/datasets/bombeiros"
+  },
+  {
+    "id": "cb-cml-4",
+    "name": "RSB - 2ª Companhia – Santo Amaro",
+    "address": "Rua Filinto Elisio N 31, Alcantara, 1300 Lisboa",
+    "phone": "213638414",
+    "latitude": 38.7033803317979,
+    "longitude": -9.18479779928573,
+    "source": "https://dados.gov.pt/datasets/bombeiros"
+  },
+  {
+    "id": "cb-cml-9",
+    "name": "RSB - 1ª Companhia – Dom Carlos I",
+    "address": "Avenida Dom Carlos Primeiro, Estrela, 1200 Lisboa",
+    "phone": "213974041",
+    "latitude": 38.7101209784813,
+    "longitude": -9.15401685010527,
+    "source": "https://dados.gov.pt/datasets/bombeiros"
+  },
+  {
+    "id": "cb-d0154bd4362887",
+    "name": "Bombeiros Voluntários de Palmela",
+    "address": "Avenida dos Bombeiros Voluntários, 2950-209 Palmela",
+    "phone": "212336810",
+    "latitude": 38.570556,
+    "longitude": -8.899167,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-d095faef8ad432",
+    "name": "Bombeiros Voluntários de Cinfães",
+    "address": "Rua Coronel Numa Pompílio, 3, 4690-033 Cinfães",
+    "phone": "255561567",
+    "latitude": 41.073695,
+    "longitude": -8.097485,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-d0e1fefc042edc",
+    "name": "Bombeiros Voluntários de São João da Madeira",
+    "address": "São João da Madeira",
+    "phone": "256834115",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://www.bvsjm.pt/pt/inicio"
+  },
+  {
+    "id": "cb-d13d77608482f1",
+    "name": "Bombeiros Voluntários de Braga",
+    "address": "Largo Paulo Orósio, 4700-036 Braga",
+    "phone": "253200430",
+    "latitude": 41.547592,
+    "longitude": -8.428458,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-d17c3234131998",
+    "name": "Bombeiros Voluntários de Vila Verde",
+    "address": "4720 Vila Verde",
+    "phone": "253310390",
+    "latitude": 41.651617,
+    "longitude": -8.439074,
+    "source": "https://jf-freiriz.pt/links-uteis/",
+    "coordinateSource": "https://www.openstreetmap.org/way/783268071"
+  },
+  {
+    "id": "cb-d1908dd9b46c01",
+    "name": "Bombeiros Voluntários de Resende",
+    "address": "Resende",
+    "phone": "254877122",
+    "latitude": 41.10485,
+    "longitude": -7.96038,
+    "source": "https://cm-resende.pt/protecao-civil/",
+    "coordinateSource": "https://www.openstreetmap.org/way/108166253"
+  },
+  {
+    "id": "cb-d19cb2f8c31634",
+    "name": "Bombeiros Voluntários de Cerva",
+    "address": "",
+    "phone": "259470311",
+    "latitude": 41.470827,
+    "longitude": -7.848654,
+    "source": "https://bombeiroscerva.pt/",
+    "coordinateSource": "https://www.openstreetmap.org/way/885235103"
+  },
+  {
+    "id": "cb-d1e2cf47036ebb",
+    "name": "Bombeiros Voluntários de Ribeira de Pena",
+    "address": "Ribeira de Pena",
+    "phone": "259494215",
+    "latitude": 41.521899,
+    "longitude": -7.793077,
+    "source": "https://bombeirospinhalnovo.com/contatos-corporacoes-norte-rio-douro/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1482946309"
+  },
+  {
+    "id": "cb-d304e555cbb1ce",
+    "name": "Bombeiros Paço d'Arcos (Quartel Operacional)",
+    "address": "Rua Parque Desportivo 15, 2770-132 Oeiras e São Julião da Barra, Paço de Arcos e Caxias",
+    "phone": "214409670",
+    "latitude": 38.705813,
+    "longitude": -9.295919,
+    "source": "https://bvpacodearcos.pt/contactos/",
+    "coordinateSource": "https://www.openstreetmap.org/node/2229555395"
+  },
+  {
+    "id": "cb-d36c43fe94b852",
+    "name": "Bombeiros Voluntários de Vila Nova de Foz Côa",
+    "address": "Vila Nova de Foz Côa",
+    "phone": "279768100",
+    "latitude": 41.083738,
+    "longitude": -7.139022,
+    "source": "https://bombeirospinhalnovo.com/contatos-outras-corporacoes-entre-os-rios-douro-e-mondego/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1271993039"
+  },
+  {
+    "id": "cb-d373a8af8f19f3",
+    "name": "Bombeiros Voluntários de Figueiró dos Vinhos",
+    "address": "Rua dos Bombeiros Voluntários, 4, 3260-419 Figueiró dos Vinhos",
+    "phone": "236552122",
+    "latitude": 39.900033,
+    "longitude": -8.274397,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-d3aa0be04ff4d2",
+    "name": "Bombeiros Voluntários de Salvação Pública de Chaves",
+    "address": "Rua Júlio Pereira, 5400-834 Santa Cruz - Trindade",
+    "phone": "276323290",
+    "latitude": 41.77056,
+    "longitude": -7.46944,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-d40eccdc801d87",
+    "name": "Bombeiros de Santana",
+    "address": "Santana",
+    "phone": "291570110",
+    "latitude": 32.809911,
+    "longitude": -16.886919,
+    "source": "https://www.madeira.gov.pt/drt/Estrutura/DRT/ContactosUteis",
+    "coordinateSource": "https://www.openstreetmap.org/way/137577300"
+  },
+  {
+    "id": "cb-d4323684285672",
+    "name": "Bombeiros Municipais de Alcanena",
+    "address": "Rua Comandante Mário Branco Madeira, 2380-048 Alcanena",
+    "phone": "249887200",
+    "latitude": 39.458342,
+    "longitude": -8.667201,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-d4762e00d7068c",
+    "name": "Bombeiros Voluntários de Brasfemes",
+    "address": "Coimbra",
+    "phone": "239910000",
+    "latitude": 40.269012,
+    "longitude": -8.401133,
+    "source": "https://www.bombeiroscoimbra.pt/federadas",
+    "coordinateSource": "https://www.openstreetmap.org/way/1495815166"
+  },
+  {
+    "id": "cb-d525353ded2da8",
+    "name": "Bombeiros Voluntários do Dafundo",
+    "address": "",
+    "phone": "214146410",
+    "latitude": 38.706169,
+    "longitude": -9.240833,
+    "source": "https://bombeirospinhalnovo.com/contatos-corporacoes-entre-rios-mondego-e-tejo-distrito-lisboa/",
+    "coordinateSource": "https://www.openstreetmap.org/way/144007641"
+  },
+  {
+    "id": "cb-d52941c4389b5c",
+    "name": "Bombeiros Voluntários da Chamusca",
+    "address": "Largo da República, 3, 2140-133 Chamusca",
+    "phone": "249769220",
+    "latitude": 39.358124,
+    "longitude": -8.480311,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-d5792de7f96243",
+    "name": "Bombeiros do Município de Tomar",
+    "address": "Rua de Stª Iria, 2300-475 Tomar",
+    "phone": "249329140",
+    "latitude": 39.603096,
+    "longitude": -8.408841,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-d6ad812773199f",
+    "name": "Bombeiros Voluntários de Caminha",
+    "address": "Rua Visconde Sousa Rego, 4910-156 Caminha",
+    "phone": "258719500",
+    "latitude": 41.875194,
+    "longitude": -8.839585,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-d70664fc035805",
+    "name": "Bombeiros Voluntários Tirsenses",
+    "address": "Avenida Sousa Cruz, 850, 4780-365 Santo Tirso",
+    "phone": "252830500",
+    "latitude": 41.34175,
+    "longitude": -8.477117,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-d80d948659c386",
+    "name": "Bombeiros Voluntários de Santa Marinha do Zêzere",
+    "address": "Rua dos Arieiros, Santa Marinha do Zêzere",
+    "phone": "254882544",
+    "latitude": 41.145375,
+    "longitude": -7.949886,
+    "source": "https://bvsmz.pt/Noticias.php",
+    "coordinateSource": "https://www.openstreetmap.org/node/13086855038"
+  },
+  {
+    "id": "cb-d8b1ac1a164148",
+    "name": "Bombeiros de Espinho",
+    "address": "Rua do Porto, 221, 4500-557 Espinho",
+    "phone": "227340005",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://bvconcelhoespinho.com/contactos/"
+  },
+  {
+    "id": "cb-d96ecc6f027a1d",
+    "name": "Bombeiros Voluntários de Vila Meã",
+    "address": "Rua 5 de Outubro, 4605-378 Vila Meã REAL",
+    "phone": "255732222",
+    "latitude": 41.247428,
+    "longitude": -8.191689,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-d9899b2da01db2",
+    "name": "Bombeiros Voluntários de Montemor-o-Novo",
+    "address": "Largo Bento de Jesus Caraça, 7050-112 Montemor-o-Novo",
+    "phone": "266899180",
+    "latitude": 38.647645,
+    "longitude": -8.215513,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-d9d7561508e161",
+    "name": "Bombeiros de Peniche",
+    "address": "Av. Porto de Pesca, 2520-208 Peniche",
+    "phone": "262780003",
+    "latitude": 39.357916,
+    "longitude": -9.376137,
+    "source": "https://www.cm-peniche.pt/cmpeniche/uploads/writer_file/document/15864/clas_de_peniche.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/949488465"
+  },
+  {
+    "id": "cb-dbab8a369508cb",
+    "name": "Bombeiros Voluntários de Benavente",
+    "address": "Avenida Dr. Francisco J. Calheiros Lopes, 2130-014 Benavente",
+    "phone": "263519791",
+    "latitude": 38.978828,
+    "longitude": -8.806007,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-dbfa823b203a07",
+    "name": "Bombeiros Voluntários de Melgaço",
+    "address": "Largo Hermenegildo Solheiro, Melgaço",
+    "phone": "251402599",
+    "latitude": 42.112558,
+    "longitude": -8.25985,
+    "source": "https://www.cm-melgaco.pt/viver-2/informacoes-uteis/",
+    "coordinateSource": "https://www.openstreetmap.org/way/365354527"
+  },
+  {
+    "id": "cb-dc70a40e85446e",
+    "name": "Corpo de Bombeiros do Faial",
+    "address": "Zona Industrial de Sta. Bárbara - Rua G, n.º 2 9900-408 HORTA",
+    "phone": "292200850",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/"
+  },
+  {
+    "id": "cb-dd77c2141d1bc0",
+    "name": "Bombeiros Voluntários Vale Besteiros",
+    "address": "Avenida Doutor João Almiro 12, 3456-056 Campo de Besteiros",
+    "phone": "232857000",
+    "latitude": 40.556788,
+    "longitude": -8.133659,
+    "source": "https://bombeirospinhalnovo.com/contatos-outras-corporacoes-entre-os-rios-douro-e-mondego/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1254608459"
+  },
+  {
+    "id": "cb-de2faaaf653cfa",
+    "name": "Bombeiros Voluntários de Sintra",
+    "address": "Avenida da Aviação Portuguesa",
+    "phone": "219236200",
+    "latitude": 38.807702,
+    "longitude": -9.377517,
+    "source": "https://bombeirospinhalnovo.com/contatos-corporacoes-entre-rios-mondego-e-tejo-distrito-lisboa/",
+    "coordinateSource": "https://www.openstreetmap.org/node/1571690595"
+  },
+  {
+    "id": "cb-dec8e87036684e",
+    "name": "Bombeiros Voluntários da Moita",
+    "address": "Rua D. Manuel I, Apartado 25, 2860-361 Moita",
+    "phone": "212890044",
+    "latitude": 38.649085,
+    "longitude": -8.983293,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-dfe7f1e6212cf3",
+    "name": "Bombeiros Voluntários de Arouca",
+    "address": "Rua dos Bombeiros Voluntários de Arouca, 4540-130 Arouca",
+    "phone": "256944800",
+    "latitude": 40.928402,
+    "longitude": -8.242467,
+    "source": "https://www.cm-arouca.pt/municipio/areas-de-atuacao/cultura-e-turismo/associativismo/",
+    "coordinateSource": "https://www.openstreetmap.org/way/889373621"
+  },
+  {
+    "id": "cb-e06d443f67e6d6",
+    "name": "Bombeiros Voluntários de Almoçageme",
+    "address": "Avenida Doutor Brandão de Vasconcelos 82, 2705-018 Almoçageme",
+    "phone": "219288171",
+    "latitude": 38.795351,
+    "longitude": -9.470012,
+    "source": "https://bvalmocageme.webnode.pt/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1420265068"
+  },
+  {
+    "id": "cb-e132c004cf0870",
+    "name": "Bombeiros Voluntários da Trofa",
+    "address": "Rua D. Pedro V, 4785-306 Trofa",
+    "phone": "252400700",
+    "latitude": 41.340963,
+    "longitude": -8.557592,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-e3abcd549dc137",
+    "name": "Bombeiros Voluntários de Carrazedo de Montenegro",
+    "address": "Avenida Bombeiros Voluntários, 5445-151 Carrazedo de Montenegro",
+    "phone": "278781210",
+    "latitude": 41.569444,
+    "longitude": -7.425278,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-e47c254f311c02",
+    "name": "Bombeiros Voluntários de Fajões",
+    "address": "Rua dos Bombeiros Voluntários, 3700 - 660 Fajões",
+    "phone": "256851122",
+    "latitude": 40.91839,
+    "longitude": -8.425352,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-e5cd2fba3ea767",
+    "name": "Bombeiros Voluntários de Cheires",
+    "address": "Rua do Adro, 5070-342 Cheires geral.bvc@sapo.pt",
+    "phone": "259686259",
+    "latitude": 41.28348,
+    "longitude": -7.540947,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-e6fd1552782530",
+    "name": "Corpo de Bombeiros Municipais da Figueira da Foz",
+    "address": "Figueira da Foz",
+    "phone": "233402800",
+    "latitude": null,
+    "longitude": null,
+    "source": "https://www.bombeiroscoimbra.pt/federadas"
+  },
+  {
+    "id": "cb-e9182f2cef3c58",
+    "name": "Bombeiros da Ribeira Brava",
+    "address": "Ribeira Brava",
+    "phone": "291952288",
+    "latitude": 32.679638,
+    "longitude": -17.05872,
+    "source": "https://www.madeira.gov.pt/drt/Estrutura/DRT/ContactosUteis",
+    "coordinateSource": "https://www.openstreetmap.org/node/984790500"
+  },
+  {
+    "id": "cb-e9603d90a3e800",
+    "name": "Bombeiros Voluntários de Tondela",
+    "address": "Avenida dos Bombeiros Voluntários 12, 3460-572 Tondela",
+    "phone": "232814110",
+    "latitude": 40.514922,
+    "longitude": -8.081225,
+    "source": "https://bvtondela.com/contactos-2/",
+    "coordinateSource": "https://www.openstreetmap.org/way/416939673"
+  },
+  {
+    "id": "cb-e9a93a65472b65",
+    "name": "Bombeiros Voluntários de Ponte de Lima",
+    "address": "Avenida dos Bombeiros Voluntários, 409, 4990-150 Ponte de Lima",
+    "phone": "258909200",
+    "latitude": 41.757434,
+    "longitude": -8.58308,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-e9e4b641c8cefa",
+    "name": "Bombeiros Voluntários de Castelo Branco",
+    "address": "Rua Comandante Lúcio Miguel Pereira, 6000-465 Castelo Branco",
+    "phone": "272342122",
+    "latitude": 39.819343,
+    "longitude": -7.504157,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-e9fed7e723032c",
+    "name": "Bombeiros Voluntários de Viana do Alentejo",
+    "address": "Viana do Alentejo",
+    "phone": "266953123",
+    "latitude": 38.337599,
+    "longitude": -8.006181,
+    "source": "https://www.cm-vianadoalentejo.pt/municipe/areas-de-acao/saude/linhas-de-apoio-e-emergencia/",
+    "coordinateSource": "https://www.openstreetmap.org/way/115627866"
+  },
+  {
+    "id": "cb-ea783e164b5fe4",
+    "name": "Bombeiros Voluntários de Ponte da Barca",
+    "address": "Rua Dr. Francisco Sá Carneiro, 4980-633 Ponte da Barca",
+    "phone": "258452107",
+    "latitude": 41.805056,
+    "longitude": -8.414529,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-eac1a9250dfb91",
+    "name": "Bombeiros Voluntários de Mondim de Basto",
+    "address": "Avenida da Igreja, 2, 4880-231, Mondim de Basto",
+    "phone": "255111234",
+    "latitude": 41.409444,
+    "longitude": -7.954444,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ebd88fe2732283",
+    "name": "Bombeiros Voluntários de Salvaterra de Magos",
+    "address": "Estrada Nacional 114-3, Zona Desportiva, 2120-080 Salvaterra de Magos",
+    "phone": "263504463",
+    "latitude": 39.023611,
+    "longitude": -8.788056,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ec2e921b5604ac",
+    "name": "Bombeiros Voluntários de Sousel",
+    "address": "Estrada da Circunvalação, 7470-210 Sousel",
+    "phone": "268550030",
+    "latitude": 38.956111,
+    "longitude": -7.67,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ec340343f54904",
+    "name": "Bombeiros Voluntários de Ourém",
+    "address": "Avenida Dom Nuno Álvares Pereira, 2490-488 Ourém",
+    "phone": "249540500",
+    "latitude": 39.65663,
+    "longitude": -8.580072,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ec5e21b70fb5ca",
+    "name": "Bombeiros Odemira",
+    "address": "Odemira",
+    "phone": "283320800",
+    "latitude": 37.595885,
+    "longitude": -8.633294,
+    "source": "https://www.jf-saoteotonio.pt/contactos-uteis/",
+    "coordinateSource": "https://www.openstreetmap.org/way/430211962"
+  },
+  {
+    "id": "cb-ec5f545a3572ee",
+    "name": "Bombeiros Voluntários de Alcanede",
+    "address": "Rua Cidade de Santarém, 5-7, 2025 Alcanede",
+    "phone": "243409200",
+    "latitude": 39.40624,
+    "longitude": -8.817253,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ec6029ac79265b",
+    "name": "Bombeiros Voluntários de Aguiar da Beira",
+    "address": "Rua dos Bombeiros Voluntários, 12, 3570-220 Aguiar da Beira",
+    "phone": "232688444",
+    "latitude": 40.817597,
+    "longitude": -7.537222,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ec73d15a2c45ca",
+    "name": "Bombeiros Voluntários da Figueira da Foz",
+    "address": "Rua Heróis Ultramar, 3080-147 Figueira da Foz",
+    "phone": "233402260",
+    "latitude": 40.154268,
+    "longitude": -8.85341,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ecaec2b8f39335",
+    "name": "Bombeiros Voluntários de Nisa",
+    "address": "R. Dr. Cruz Malpique, 6050-341 Nisa",
+    "phone": "245412303",
+    "latitude": 39.514576,
+    "longitude": -7.651936,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ecb718922d8dda",
+    "name": "Bombeiros Voluntários de Vila do Bispo",
+    "address": "Urbanização Nossa Senhora do Amparo - Nossa Senhora do Amparo, 8650-436 Vila do Bispo",
+    "phone": "282639285",
+    "latitude": 37.081006,
+    "longitude": -8.910723,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ecc5474eb8182d",
+    "name": "Bombeiros Voluntários de Felgueiras",
+    "address": "Rua Costa Guimarães, Apartado 79, 4610 - 135 Felgueiras",
+    "phone": "255926666",
+    "latitude": 41.368254,
+    "longitude": -8.19657,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-ede855f75d0b1a",
+    "name": "Corpo de Bombeiros da Calheta S. Jorge",
+    "address": "Rua Manuel Machado Pacheco 9850-041 CALHETA S. JORGE",
+    "phone": "295460110",
+    "latitude": 38.601373,
+    "longitude": -28.01795,
+    "source": "https://www.prociv.azores.gov.pt/bombeiros/corpos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/145866527"
+  },
+  {
+    "id": "cb-ef5b598bda285b",
+    "name": "Bombeiros Voluntários de Condeixa-a-Nova",
+    "address": "Avenida Visconde de Alverca, 3150-120 Condeixa-a-Nova",
+    "phone": "239941503",
+    "latitude": 40.112625,
+    "longitude": -8.496671,
+    "source": "https://cm-condeixa.pt/autarquia/contactos/contactos-publicos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1420254063"
+  },
+  {
+    "id": "cb-f03553c138ad7b",
+    "name": "Bombeiros Voluntários de Ponte de Sor",
+    "address": "Avenida Manuel Pires Filipe, 24, 7400-223 Ponte de Sor",
+    "phone": "242292160",
+    "latitude": 39.252172,
+    "longitude": -8.006818,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-f0da378c4f28fa",
+    "name": "Bombeiros Voluntários de Portimão",
+    "address": "Rua dos Bombeiros Voluntários, 8500-649",
+    "phone": "282420130",
+    "latitude": 37.141467,
+    "longitude": -8.54314,
+    "source": "https://www.cm-portimao.pt/rodape/contactos/camara-municipal-de-portimao/179-presidente-da-camara/5-servico-municipal-de-protecao-civil",
+    "coordinateSource": "https://www.openstreetmap.org/way/218525080"
+  },
+  {
+    "id": "cb-f1c1089e7be92a",
+    "name": "Bombeiros Voluntários de Folgosinho",
+    "address": "6290-081 Folgosinho",
+    "phone": "238745129",
+    "latitude": 40.510626,
+    "longitude": -7.51554,
+    "source": "https://www.cm-gouveia.pt/contactos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/528801612"
+  },
+  {
+    "id": "cb-f201dac0428f4e",
+    "name": "Bombeiros Voluntários de Manteigas",
+    "address": "Rua dos Bombeiros Voluntários, 6260-120 Manteigas Manteigas",
+    "phone": "275982333",
+    "latitude": 40.403672,
+    "longitude": -7.534792,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-f29d5c6a47f382",
+    "name": "Bombeiros Voluntários de Almodôvar",
+    "address": "Almodôvar",
+    "phone": "286660140",
+    "latitude": 37.512322,
+    "longitude": -8.056831,
+    "source": "https://www.bombeirosalmodovar.pt/pages/links.php",
+    "coordinateSource": "https://www.openstreetmap.org/way/735362278"
+  },
+  {
+    "id": "cb-f2a333750ddde3",
+    "name": "Bombeiros Voluntários de Viseu",
+    "address": "Rua José Branquinho, 3510-001 Viseu",
+    "phone": "232420390",
+    "latitude": 40.679764,
+    "longitude": -7.876119,
+    "source": "https://www.jf-abraveses.pt/freguesia/psp-gnr-bombeiros",
+    "coordinateSource": "https://www.openstreetmap.org/way/532165973"
+  },
+  {
+    "id": "cb-f2f8c633b04a69",
+    "name": "Bombeiros Mistos de Santiago do Cacém",
+    "address": "Rua Ramos da Costa, 7540-205 Santiago do Cacém",
+    "phone": "269810490",
+    "latitude": 38.01362,
+    "longitude": -8.692416,
+    "source": "https://www.cm-santiagocacem.pt/contactos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1531719767"
+  },
+  {
+    "id": "cb-f44d10c6667eab",
+    "name": "Bombeiros Voluntários de Oliveira do Hospital",
+    "address": "Avenida Doutor Carlos Campos, 3400-058 Oliveira do Hospital",
+    "phone": "238602707",
+    "latitude": 40.362556,
+    "longitude": -7.860558,
+    "source": "https://www.jf-alvocodasvarzeas.pt/pt_pt/utils",
+    "coordinateSource": "https://www.openstreetmap.org/way/1381182589"
+  },
+  {
+    "id": "cb-f504c6f6f66d32",
+    "name": "Bombeiros Voluntários de Serpins",
+    "address": "Terra da Gaga, Apartado 17, 3200-350 Serpins",
+    "phone": "239970000",
+    "latitude": 40.1658,
+    "longitude": -8.201347,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-f699d4df28abb8",
+    "name": "Bombeiros Municipais do Cartaxo",
+    "address": "Rua Serpa Pinto, 2070 - 116 Cartaxo",
+    "phone": "243700800",
+    "latitude": 39.162796,
+    "longitude": -8.78349,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-f7437af3e0a92c",
+    "name": "Bombeiros de Arrifana",
+    "address": "Santa Maria da Feira",
+    "phone": "256831055",
+    "latitude": 40.911309,
+    "longitude": -8.496038,
+    "source": "https://cm-feira.pt/documents/20142/0/02_Parte_II_V04.pdf/861609bd-e35f-ff52-0102-c1fd9202ceea",
+    "coordinateSource": "https://www.openstreetmap.org/way/871895184"
+  },
+  {
+    "id": "cb-f74c9a85aebf0e",
+    "name": "Bombeiros Voluntários de Constância",
+    "address": "Estrada Nacional, 3, 2250-028 Constância",
+    "phone": "249739241",
+    "latitude": 39.477599,
+    "longitude": -8.336554,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-f7c66c0182a01d",
+    "name": "Bombeiros Voluntários de Castro Verde",
+    "address": "Avenida dos Bombeiros, 7780-122 Castro Verde",
+    "phone": "286320020",
+    "latitude": 37.703609,
+    "longitude": -8.084522,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-f8b74b4246df81",
+    "name": "Bombeiros Voluntários de Castro Daire",
+    "address": "Avenida dos Bombeiros Voluntários, 67, 3600-140 Castro Daire",
+    "phone": "232319050",
+    "latitude": 40.89909,
+    "longitude": -7.934444,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-f90308e5aeae15",
+    "name": "Bombeiros Voluntários da Póvoa de Varzim",
+    "address": "Rua Arquiteto Ventura Terra, 4490-478 Póvoa de Varzim",
+    "phone": "252291500",
+    "latitude": 41.380483,
+    "longitude": -8.761882,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-f97c7a54ae2e54",
+    "name": "Bombeiros Voluntários de Ílhavo",
+    "address": "Via da Barquinha",
+    "phone": "234330005",
+    "latitude": 40.60009,
+    "longitude": -8.676662,
+    "source": "https://jf-gafanhadanazare.pt/contactos-uteis/",
+    "coordinateSource": "https://www.openstreetmap.org/way/450768973"
+  },
+  {
+    "id": "cb-fa9f3729b5745e",
+    "name": "Bombeiros Voluntários de Caxarias",
+    "address": "Rua Bombeiros Voluntários 5, 2435-123 Caxarias",
+    "phone": "249574415",
+    "latitude": 39.716001,
+    "longitude": -8.539809,
+    "source": "https://bombeiroscaxarias.pt/eip/",
+    "coordinateSource": "https://www.openstreetmap.org/way/581259086"
+  },
+  {
+    "id": "cb-fb9df16b562ee8",
+    "name": "Bombeiros Municipais de Santarém",
+    "address": "Rua Zeferino Brandão, 2005-240 Santarém",
+    "phone": "243333091",
+    "latitude": 39.239982,
+    "longitude": -8.686813,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-fbf609a1b50d79",
+    "name": "Bombeiros Voluntários de Alvalade",
+    "address": "",
+    "phone": "269595117",
+    "latitude": 37.936455,
+    "longitude": -8.392192,
+    "source": "https://www.cm-santiagocacem.pt/contactos/",
+    "coordinateSource": "https://www.openstreetmap.org/way/1492886641"
+  },
+  {
+    "id": "cb-fc27a75848a682",
+    "name": "Bombeiros Voluntários de Castanheira de Pêra",
+    "address": "Rua dos Bombeiros Voluntários 1, 3280-035 Castanheira de Pera",
+    "phone": "236432310",
+    "latitude": 40.004796,
+    "longitude": -8.21126,
+    "source": "https://www.cm-castanheiradepera.pt/PT/contactos",
+    "coordinateSource": "https://www.openstreetmap.org/way/1006997835"
+  },
+  {
+    "id": "cb-fc7dd1a3fb2da9",
+    "name": "Bombeiros Voluntários de Mourão",
+    "address": "Mourão",
+    "phone": "266586220",
+    "latitude": 38.381698,
+    "longitude": -7.345728,
+    "source": "https://www.cm-mourao.pt/wp-content/uploads/2021/07/Plano-de-Contingencia-Verao-Ativo-2021.pdf",
+    "coordinateSource": "https://www.openstreetmap.org/way/348807545"
+  },
+  {
+    "id": "cb-fc8f838e1f28a8",
+    "name": "Bombeiros Voluntários Famalicenses",
+    "address": "Avenida Carlos Bacelar, Apartado 106, 4764-901 Vila Nova de Famalicão",
+    "phone": "252330201",
+    "latitude": 41.411228,
+    "longitude": -8.517012,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-fdad70910a6477",
+    "name": "Bombeiros Voluntários de Penalva do Castelo",
+    "address": "Rua 1º de Dezembro, 3550 – 135 Penalva do Castelo",
+    "phone": "232641444",
+    "latitude": 40.675833,
+    "longitude": -7.697222,
+    "source": "https://prociv.gov.pt/pt/contactos/mapa-contactos/"
+  },
+  {
+    "id": "cb-fdce4b9b144b85",
+    "name": "Bombeiros de Bucelas",
+    "address": "Largo dos Bombeiros Voluntários, 4, 2670-636 Bucelas",
+    "phone": "219694007",
+    "latitude": 38.900938,
+    "longitude": -9.116198,
+    "source": "https://www.cm-loures.pt/artigo.aspx?displayid=318",
+    "coordinateSource": "https://www.openstreetmap.org/way/1061504807"
+  },
+  {
+    "id": "cb-ff2856c169abc1",
+    "name": "Bombeiros Voluntários de Santa Comba Dão",
+    "address": "Santa Comba Dão",
+    "phone": "232888095",
+    "latitude": 40.397933,
+    "longitude": -8.133006,
+    "source": "https://www.bvscdao.pt/politica-de-privacidade/",
+    "coordinateSource": "https://www.openstreetmap.org/way/981918891"
+  },
+  {
+    "id": "cb-osm-node10006200924",
+    "name": "Bombeiros Voluntários de Santa Cruz da Trapa",
+    "address": "",
+    "phone": "",
+    "latitude": 40.774544,
+    "longitude": -8.141457,
+    "source": "https://www.openstreetmap.org/node/10006200924"
+  },
+  {
+    "id": "cb-osm-node1544147603",
+    "name": "Repartição de Bombeiros de Sacavem",
+    "address": "",
+    "phone": "",
+    "latitude": 38.843494,
+    "longitude": -9.083449,
+    "source": "https://www.openstreetmap.org/node/1544147603"
+  },
+  {
+    "id": "cb-osm-node1563859642",
+    "name": "Bombeiros Voluntários de Vila do Conde - Secção de Fornelo",
+    "address": "",
+    "phone": "",
+    "latitude": 41.332493,
+    "longitude": -8.645501,
+    "source": "https://www.openstreetmap.org/node/1563859642"
+  },
+  {
+    "id": "cb-osm-node1589903176",
+    "name": "Bombeiros Municipais",
+    "address": "",
+    "phone": "",
+    "latitude": 37.033105,
+    "longitude": -7.837694,
+    "source": "https://www.openstreetmap.org/node/1589903176"
+  },
+  {
+    "id": "cb-osm-node1650422094",
+    "name": "Bombeiros Voluntários Moreira - Secção Águas Santas",
+    "address": "",
+    "phone": "",
+    "latitude": 41.200717,
+    "longitude": -8.59265,
+    "source": "https://www.openstreetmap.org/node/1650422094"
+  },
+  {
+    "id": "cb-osm-node1694702872",
+    "name": "Bombeiros",
+    "address": "",
+    "phone": "",
+    "latitude": 40.349775,
+    "longitude": -7.089539,
+    "source": "https://www.openstreetmap.org/node/1694702872"
+  },
+  {
+    "id": "cb-osm-node1789775247",
+    "name": "Bombeiros de Vialonga",
+    "address": "",
+    "phone": "",
+    "latitude": 38.87376,
+    "longitude": -9.079256,
+    "source": "https://www.openstreetmap.org/node/1789775247"
+  },
+  {
+    "id": "cb-osm-node2078077893",
+    "name": "Associação Humanitária Bombeiros Voluntários de Vieira do Minho - Secção de Ruivães",
+    "address": "",
+    "phone": "",
+    "latitude": 41.684435,
+    "longitude": -8.047415,
+    "source": "https://www.openstreetmap.org/node/2078077893"
+  },
+  {
+    "id": "cb-osm-node2111341157",
+    "name": "Bombeiros Voluntários de Pombal - 5ª Secção",
+    "address": "",
+    "phone": "",
+    "latitude": 39.796498,
+    "longitude": -8.587771,
+    "source": "https://www.openstreetmap.org/node/2111341157"
+  },
+  {
+    "id": "cb-osm-node2595359959",
+    "name": "Bombeiros Voluntários de Fragoso",
+    "address": "",
+    "phone": "",
+    "latitude": 41.612867,
+    "longitude": -8.699064,
+    "source": "https://www.openstreetmap.org/node/2595359959"
+  },
+  {
+    "id": "cb-osm-node2969177764",
+    "name": "Bombeiros da Granja do Ulmeiro",
+    "address": "Rua da Estrada Larga, 3130-080 Granja do Ulmeiro",
+    "phone": "",
+    "latitude": 40.160047,
+    "longitude": -8.634594,
+    "source": "https://www.openstreetmap.org/node/2969177764"
+  },
+  {
+    "id": "cb-osm-node3617255726",
+    "name": "Bombeiros Voluntários de Moscavide e Portela",
+    "address": "",
+    "phone": "",
+    "latitude": 38.778865,
+    "longitude": -9.110661,
+    "source": "https://www.openstreetmap.org/node/3617255726"
+  },
+  {
+    "id": "cb-osm-node4337343554",
+    "name": "Bombeiros Voluntários de Vila do Conde - Secção de Vilar do Pinheiro",
+    "address": "",
+    "phone": "",
+    "latitude": 41.273361,
+    "longitude": -8.667207,
+    "source": "https://www.openstreetmap.org/node/4337343554"
+  },
+  {
+    "id": "cb-osm-node4614279771",
+    "name": "Bombeiros Voluntários da Areosa - Rio Tinto",
+    "address": "",
+    "phone": "",
+    "latitude": 41.182484,
+    "longitude": -8.58032,
+    "source": "https://www.openstreetmap.org/node/4614279771"
+  },
+  {
+    "id": "cb-osm-node4707337610",
+    "name": "Bombeiros Voluntários de Queluz",
+    "address": "",
+    "phone": "",
+    "latitude": 38.756252,
+    "longitude": -9.250043,
+    "source": "https://www.openstreetmap.org/node/4707337610"
+  },
+  {
+    "id": "cb-osm-node5050874453",
+    "name": "Bombeiros Voluntários das Lajes das Flores",
+    "address": "Avenida do Emigrante, 9960-431 Lajes das Flores",
+    "phone": "292590090",
+    "latitude": 39.375712,
+    "longitude": -31.177351,
+    "source": "https://www.openstreetmap.org/node/5050874453"
+  },
+  {
+    "id": "cb-osm-node5067398796",
+    "name": "Bombeiros Voluntários do Beato e Penha de frança",
+    "address": "Rua do Grilo 38A/40",
+    "phone": "218681095",
+    "latitude": 38.732681,
+    "longitude": -9.106011,
+    "source": "https://www.openstreetmap.org/node/5067398796"
+  },
+  {
+    "id": "cb-osm-node6100551579",
+    "name": "Bombeiros Voluntários Moreira-Maia",
+    "address": "",
+    "phone": "",
+    "latitude": 41.22761,
+    "longitude": -8.583954,
+    "source": "https://www.openstreetmap.org/node/6100551579"
+  },
+  {
+    "id": "cb-osm-node674107597",
+    "name": "Bombeiros Voluntários de Agualva-Cacém",
+    "address": "",
+    "phone": "",
+    "latitude": 38.773172,
+    "longitude": -9.296893,
+    "source": "https://www.openstreetmap.org/node/674107597"
+  },
+  {
+    "id": "cb-osm-node7881422529",
+    "name": "Associação dos Bombeiros Voluntários de Torres Vedras - Secção do Maxial",
+    "address": "",
+    "phone": "",
+    "latitude": 39.137124,
+    "longitude": -9.176048,
+    "source": "https://www.openstreetmap.org/node/7881422529"
+  },
+  {
+    "id": "cb-osm-node8911403617",
+    "name": "Bombeiros da Sereia da Gelfa",
+    "address": "",
+    "phone": "",
+    "latitude": 41.795977,
+    "longitude": -8.862106,
+    "source": "https://www.openstreetmap.org/node/8911403617"
+  },
+  {
+    "id": "cb-osm-node8961827017",
+    "name": "Bombeiros Voluntários de Silves, Secção Alcantarilha",
+    "address": "Rua dos Bombeiros Voluntários, 8365-049 Alcantarilha",
+    "phone": "282070674",
+    "latitude": 37.131382,
+    "longitude": -8.345944,
+    "source": "https://www.openstreetmap.org/node/8961827017"
+  },
+  {
+    "id": "cb-osm-node9538739660",
+    "name": "Bombeiros Voluntários de Câmara de Lobos - Destacamento Curral das Freiras",
+    "address": "ESTRADA CÓNEGO CAMACHO 7, Curral das Freiras",
+    "phone": "",
+    "latitude": 32.720363,
+    "longitude": -16.966421,
+    "source": "https://www.openstreetmap.org/node/9538739660"
+  },
+  {
+    "id": "cb-osm-node9729832033",
+    "name": "Associação Humanitária de Bombeiros Voluntários Lisbonenses",
+    "address": "Rua Camilo Castelo Branco 27, 1150-083 Lisboa",
+    "phone": "213512500",
+    "latitude": 38.725122,
+    "longitude": -9.147878,
+    "source": "https://www.openstreetmap.org/node/9729832033"
+  },
+  {
+    "id": "cb-osm-node976795168",
+    "name": "Bombeiros Voluntários de São Vicente e Porto Moniz",
+    "address": "",
+    "phone": "",
+    "latitude": 32.849294,
+    "longitude": -17.19586,
+    "source": "https://www.openstreetmap.org/node/976795168"
+  },
+  {
+    "id": "cb-osm-way1018269033",
+    "name": "Bombeiros Voluntários de Sesimbra - Destacamento da Quinta do Conde",
+    "address": "Rua Sebastião da Gama 1, Quinta do Conde",
+    "phone": "",
+    "latitude": 38.567586,
+    "longitude": -9.053323,
+    "source": "https://www.openstreetmap.org/way/1018269033"
+  },
+  {
+    "id": "cb-osm-way1018277260",
+    "name": "Bombeiros Mistos do Seixal - Secção de Fernão Ferro",
+    "address": "",
+    "phone": "",
+    "latitude": 38.595204,
+    "longitude": -9.106156,
+    "source": "https://www.openstreetmap.org/way/1018277260"
+  },
+  {
+    "id": "cb-osm-way1021583094",
+    "name": "Bombeiros Voluntários de Famalicão da Serra",
+    "address": "",
+    "phone": "",
+    "latitude": 40.441396,
+    "longitude": -7.380096,
+    "source": "https://www.openstreetmap.org/way/1021583094"
+  },
+  {
+    "id": "cb-osm-way1051587943",
+    "name": "Bombeiros Voluntários de Sernancelhe",
+    "address": "",
+    "phone": "",
+    "latitude": 40.89711,
+    "longitude": -7.490209,
+    "source": "https://www.openstreetmap.org/way/1051587943"
+  },
+  {
+    "id": "cb-osm-way1053482463",
+    "name": "Bombeiros Voluntários da Ajuda",
+    "address": "Rua Sá Nogueira, 1300-664 Ajuda",
+    "phone": "210939949",
+    "latitude": 38.710943,
+    "longitude": -9.195254,
+    "source": "https://www.openstreetmap.org/way/1053482463"
+  },
+  {
+    "id": "cb-osm-way105875011",
+    "name": "Bombeiros Voluntários de Rebordosa",
+    "address": "",
+    "phone": "",
+    "latitude": 41.217416,
+    "longitude": -8.412554,
+    "source": "https://www.openstreetmap.org/way/105875011"
+  },
+  {
+    "id": "cb-osm-way1062152231",
+    "name": "Bombeiros Voluntarios de Freixo",
+    "address": "",
+    "phone": "",
+    "latitude": 41.656672,
+    "longitude": -8.584448,
+    "source": "https://www.openstreetmap.org/way/1062152231"
+  },
+  {
+    "id": "cb-osm-way1079445480",
+    "name": "Bombeiros Mistos do Seixal",
+    "address": "",
+    "phone": "",
+    "latitude": 38.6383,
+    "longitude": -9.09842,
+    "source": "https://www.openstreetmap.org/way/1079445480"
+  },
+  {
+    "id": "cb-osm-way1080617333",
+    "name": "Bombeiros Voluntários de Oliveira de Azeméis",
+    "address": "",
+    "phone": "",
+    "latitude": 40.840202,
+    "longitude": -8.478711,
+    "source": "https://www.openstreetmap.org/way/1080617333"
+  },
+  {
+    "id": "cb-osm-way108363206",
+    "name": "Bombeiros Voluntários de Leixões",
+    "address": "",
+    "phone": "",
+    "latitude": 41.185465,
+    "longitude": -8.677584,
+    "source": "https://www.openstreetmap.org/way/108363206"
+  },
+  {
+    "id": "cb-osm-way108565618",
+    "name": "Bombeiros Voluntários da Aguda",
+    "address": "Praça Nossa Senhora de Nazaré, 4405-009 Arcozelo",
+    "phone": "227620019",
+    "latitude": 41.049182,
+    "longitude": -8.653351,
+    "source": "https://www.openstreetmap.org/way/108565618"
+  },
+  {
+    "id": "cb-osm-way1096315191",
+    "name": "Destacamento Santa Marta - Corroios",
+    "address": "Rua Manuel Ferreira 10, 2855-597 Santa Marta do Pinhal",
+    "phone": "212279530",
+    "latitude": 38.628019,
+    "longitude": -9.150181,
+    "source": "https://www.openstreetmap.org/way/1096315191"
+  },
+  {
+    "id": "cb-osm-way1098536783",
+    "name": "Quartel de Bombeiros de Penela",
+    "address": "",
+    "phone": "",
+    "latitude": 40.031416,
+    "longitude": -8.3947,
+    "source": "https://www.openstreetmap.org/way/1098536783"
+  },
+  {
+    "id": "cb-osm-way1124313635",
+    "name": "Bombeiros da Cruz Verde - Secção de Justes",
+    "address": "Largo Doutor Avelino Campos 11, 5000-121 Vila Real",
+    "phone": "259929442",
+    "latitude": 41.347767,
+    "longitude": -7.619076,
+    "source": "https://www.openstreetmap.org/way/1124313635"
+  },
+  {
+    "id": "cb-osm-way1125542303",
+    "name": "Bombeiros Voluntários da Pontinha",
+    "address": "",
+    "phone": "",
+    "latitude": 38.775038,
+    "longitude": -9.208374,
+    "source": "https://www.openstreetmap.org/way/1125542303"
+  },
+  {
+    "id": "cb-osm-way1136423413",
+    "name": "Associação Humanitária dos Bombeiros Voluntários de Vialonga",
+    "address": "",
+    "phone": "",
+    "latitude": 38.874689,
+    "longitude": -9.087843,
+    "source": "https://www.openstreetmap.org/way/1136423413"
+  },
+  {
+    "id": "cb-osm-way1138643116",
+    "name": "Bombeiros Voluntários de Vouzela - Secção de Campia",
+    "address": "",
+    "phone": "",
+    "latitude": 40.675756,
+    "longitude": -8.216933,
+    "source": "https://www.openstreetmap.org/way/1138643116"
+  },
+  {
+    "id": "cb-osm-way1146142402",
+    "name": "Bombeiros Voluntários de Oeiras",
+    "address": "Estrada de Oeiras",
+    "phone": "",
+    "latitude": 38.706979,
+    "longitude": -9.306149,
+    "source": "https://www.openstreetmap.org/way/1146142402"
+  },
+  {
+    "id": "cb-osm-way114813607",
+    "name": "Bombeiros Voluntários de Alverca",
+    "address": "",
+    "phone": "",
+    "latitude": 38.897384,
+    "longitude": -9.038683,
+    "source": "https://www.openstreetmap.org/way/114813607"
+  },
+  {
+    "id": "cb-osm-way1168863265",
+    "name": "Bombeiros Voluntários de Pombal - Secção de Louriçal",
+    "address": "Rua de Santo António 10, 3105 Louriçal",
+    "phone": "236961188",
+    "latitude": 40.000457,
+    "longitude": -8.735949,
+    "source": "https://www.openstreetmap.org/way/1168863265"
+  },
+  {
+    "id": "cb-osm-way1173971541",
+    "name": "Bombeiros Voluntários de Coja - Secção de Pomares",
+    "address": "",
+    "phone": "",
+    "latitude": 40.268997,
+    "longitude": -7.894013,
+    "source": "https://www.openstreetmap.org/way/1173971541"
+  },
+  {
+    "id": "cb-osm-way1179968082",
+    "name": "Bombeiros Voluntários de Leiria - 5ª CIA",
+    "address": "",
+    "phone": "",
+    "latitude": 39.882891,
+    "longitude": -8.837515,
+    "source": "https://www.openstreetmap.org/way/1179968082"
+  },
+  {
+    "id": "cb-osm-way1188373556",
+    "name": "Bombeiros Voluntários de Góis - Secção de Alvares",
+    "address": "",
+    "phone": "",
+    "latitude": 40.018684,
+    "longitude": -8.096937,
+    "source": "https://www.openstreetmap.org/way/1188373556"
+  },
+  {
+    "id": "cb-osm-way1201213016",
+    "name": "Bombeiros Mistos de Amora",
+    "address": "",
+    "phone": "",
+    "latitude": 38.629292,
+    "longitude": -9.134954,
+    "source": "https://www.openstreetmap.org/way/1201213016"
+  },
+  {
+    "id": "cb-osm-way1213128840",
+    "name": "Bombeiros Voluntários de Carrazedo de Montenegro",
+    "address": "",
+    "phone": "",
+    "latitude": 41.568235,
+    "longitude": -7.425502,
+    "source": "https://www.openstreetmap.org/way/1213128840"
+  },
+  {
+    "id": "cb-osm-way1225637981",
+    "name": "Bombeiros Voluntários do Concelho de Espinho",
+    "address": "",
+    "phone": "",
+    "latitude": 41.001548,
+    "longitude": -8.626006,
+    "source": "https://www.openstreetmap.org/way/1225637981"
+  },
+  {
+    "id": "cb-osm-way123839632",
+    "name": "Bombeiros Voluntários de Albergaria-a-Velha",
+    "address": "",
+    "phone": "",
+    "latitude": 40.693182,
+    "longitude": -8.480004,
+    "source": "https://www.openstreetmap.org/way/123839632"
+  },
+  {
+    "id": "cb-osm-way1263725929",
+    "name": "Bombeiros Voluntários de Espinho",
+    "address": "",
+    "phone": "",
+    "latitude": 41.005737,
+    "longitude": -8.641713,
+    "source": "https://www.openstreetmap.org/way/1263725929"
+  },
+  {
+    "id": "cb-osm-way1274544543",
+    "name": "Bombeiros Voluntários de Mafra",
+    "address": "",
+    "phone": "",
+    "latitude": 38.937249,
+    "longitude": -9.303004,
+    "source": "https://www.openstreetmap.org/way/1274544543"
+  },
+  {
+    "id": "cb-osm-way1286909507",
+    "name": "Bombeiros Municipais de Loulé - Destacamento de Almancil",
+    "address": "",
+    "phone": "",
+    "latitude": 37.08753,
+    "longitude": -8.029601,
+    "source": "https://www.openstreetmap.org/way/1286909507"
+  },
+  {
+    "id": "cb-osm-way1292604717",
+    "name": "Bombeiros Voluntários de Valbom",
+    "address": "",
+    "phone": "",
+    "latitude": 41.14042,
+    "longitude": -8.563968,
+    "source": "https://www.openstreetmap.org/way/1292604717"
+  },
+  {
+    "id": "cb-osm-way1316948872",
+    "name": "Bombeiros Voluntários de Lordelo",
+    "address": "",
+    "phone": "",
+    "latitude": 41.236056,
+    "longitude": -8.409089,
+    "source": "https://www.openstreetmap.org/way/1316948872"
+  },
+  {
+    "id": "cb-osm-way1321711924",
+    "name": "Bombeiros Voluntários da Malveira",
+    "address": "",
+    "phone": "",
+    "latitude": 38.92867,
+    "longitude": -9.260391,
+    "source": "https://www.openstreetmap.org/way/1321711924"
+  },
+  {
+    "id": "cb-osm-way1375575432",
+    "name": "Associação Humanitária de Bombeiros Voluntários de Fanhões",
+    "address": "",
+    "phone": "219747207",
+    "latitude": 38.878949,
+    "longitude": -9.150268,
+    "source": "https://www.openstreetmap.org/way/1375575432"
+  },
+  {
+    "id": "cb-osm-way1390425769",
+    "name": "Bombeiros Voluntários de Mortágua",
+    "address": "",
+    "phone": "",
+    "latitude": 40.399129,
+    "longitude": -8.227521,
+    "source": "https://www.openstreetmap.org/way/1390425769"
+  },
+  {
+    "id": "cb-osm-way1409248946",
+    "name": "Quartel dos Bombeiros da Refinaria de Sines",
+    "address": "",
+    "phone": "",
+    "latitude": 37.962046,
+    "longitude": -8.802294,
+    "source": "https://www.openstreetmap.org/way/1409248946"
+  },
+  {
+    "id": "cb-osm-way1420250835",
+    "name": "Bombeiros Voluntários de Castelo Branco - Grupo de São Vicente da Beira",
+    "address": "",
+    "phone": "",
+    "latitude": 40.036341,
+    "longitude": -7.561001,
+    "source": "https://www.openstreetmap.org/way/1420250835"
+  },
+  {
+    "id": "cb-osm-way1451486371",
+    "name": "Destacamento do Corpo de Bombeiros Municipais de Olhão",
+    "address": "",
+    "phone": "",
+    "latitude": 37.022096,
+    "longitude": -7.805553,
+    "source": "https://www.openstreetmap.org/way/1451486371"
+  },
+  {
+    "id": "cb-osm-way145295516",
+    "name": "Bombeiros Voluntários de Aljezur - Posto de Odeceixe",
+    "address": "",
+    "phone": "",
+    "latitude": 37.432907,
+    "longitude": -8.770925,
+    "source": "https://www.openstreetmap.org/way/145295516"
+  },
+  {
+    "id": "cb-osm-way1472933929",
+    "name": "Bombeiros de Montelavar",
+    "address": "",
+    "phone": "",
+    "latitude": 38.862973,
+    "longitude": -9.331436,
+    "source": "https://www.openstreetmap.org/way/1472933929"
+  },
+  {
+    "id": "cb-osm-way1491990700",
+    "name": "Bombeiros da Parede",
+    "address": "",
+    "phone": "",
+    "latitude": 38.69362,
+    "longitude": -9.352776,
+    "source": "https://www.openstreetmap.org/way/1491990700"
+  },
+  {
+    "id": "cb-osm-way1495734936",
+    "name": "Bombeiros Voluntários de Tabuaço",
+    "address": "",
+    "phone": "",
+    "latitude": 41.116214,
+    "longitude": -7.56949,
+    "source": "https://www.openstreetmap.org/way/1495734936"
+  },
+  {
+    "id": "cb-osm-way151842033",
+    "name": "Bombeiros Privativos Salvador Caetano",
+    "address": "",
+    "phone": "",
+    "latitude": 40.905945,
+    "longitude": -8.614736,
+    "source": "https://www.openstreetmap.org/way/151842033"
+  },
+  {
+    "id": "cb-osm-way1520223398",
+    "name": "Bombeiros da Administração do Porto de Sines",
+    "address": "",
+    "phone": "",
+    "latitude": 37.954475,
+    "longitude": -8.878327,
+    "source": "https://www.openstreetmap.org/way/1520223398"
+  },
+  {
+    "id": "cb-osm-way1577090079",
+    "name": "Bombeiros Voluntários Lisbonenses",
+    "address": "",
+    "phone": "",
+    "latitude": 38.742624,
+    "longitude": -9.154049,
+    "source": "https://www.openstreetmap.org/way/1577090079"
+  },
+  {
+    "id": "cb-osm-way163236650",
+    "name": "Bombeiros Voluntários de Sesimbra",
+    "address": "Largo dos Bombeiros Voluntários de Sesimbra",
+    "phone": "212288450",
+    "latitude": 38.446275,
+    "longitude": -9.102087,
+    "source": "https://www.openstreetmap.org/way/163236650"
+  },
+  {
+    "id": "cb-osm-way166178039",
+    "name": "Bombeiros Voluntários de Ourém - 3.ª Companhia - Secção Espite",
+    "address": "",
+    "phone": "",
+    "latitude": 39.762619,
+    "longitude": -8.638821,
+    "source": "https://www.openstreetmap.org/way/166178039"
+  },
+  {
+    "id": "cb-osm-way166711065",
+    "name": "Bombeiros Voluntários de Nespereira",
+    "address": "",
+    "phone": "",
+    "latitude": 41.004116,
+    "longitude": -8.181251,
+    "source": "https://www.openstreetmap.org/way/166711065"
+  },
+  {
+    "id": "cb-osm-way172763796",
+    "name": "Serviço Regional de Protecção Civil e Bombeiros dos Açores",
+    "address": "",
+    "phone": "",
+    "latitude": 38.6633,
+    "longitude": -27.204868,
+    "source": "https://www.openstreetmap.org/way/172763796"
+  },
+  {
+    "id": "cb-osm-way181068968",
+    "name": "Bombeiros Voluntários de Aveiro Novos - Secção de S. Jacinto",
+    "address": "",
+    "phone": "",
+    "latitude": 40.667935,
+    "longitude": -8.734452,
+    "source": "https://www.openstreetmap.org/way/181068968"
+  },
+  {
+    "id": "cb-osm-way23240037",
+    "name": "Bombeiros Voluntários de Paul",
+    "address": "",
+    "phone": "",
+    "latitude": 40.202595,
+    "longitude": -7.636686,
+    "source": "https://www.openstreetmap.org/way/23240037"
+  },
+  {
+    "id": "cb-osm-way247283803",
+    "name": "Bombeiros Voluntários da Pampilhosa",
+    "address": "48",
+    "phone": "",
+    "latitude": 40.337491,
+    "longitude": -8.423103,
+    "source": "https://www.openstreetmap.org/way/247283803"
+  },
+  {
+    "id": "cb-osm-way260439198",
+    "name": "Bombeiros Voluntários de Pampilhosa da Serra",
+    "address": "Avenida dos Bombeiros, 3329 Pampilhosa da Serra",
+    "phone": "",
+    "latitude": 40.046789,
+    "longitude": -7.948747,
+    "source": "https://www.openstreetmap.org/way/260439198"
+  },
+  {
+    "id": "cb-osm-way260632703",
+    "name": "Associação Humanitária Bombeiros Voluntários Camarate",
+    "address": "",
+    "phone": "",
+    "latitude": 38.799552,
+    "longitude": -9.132778,
+    "source": "https://www.openstreetmap.org/way/260632703"
+  },
+  {
+    "id": "cb-osm-way260689647",
+    "name": "Bombeiros de Algueirão - Mem Martins",
+    "address": "Rua Professor Doutor Joaquim Fontes, 2725-343 Mem Martins",
+    "phone": "219228500",
+    "latitude": 38.79469,
+    "longitude": -9.348801,
+    "source": "https://www.openstreetmap.org/way/260689647"
+  },
+  {
+    "id": "cb-osm-way264391838",
+    "name": "Bombeiros Voluntários de Sines",
+    "address": "",
+    "phone": "",
+    "latitude": 37.958465,
+    "longitude": -8.862827,
+    "source": "https://www.openstreetmap.org/way/264391838"
+  },
+  {
+    "id": "cb-osm-way273993619",
+    "name": "Bombeiros Voluntários de Caneças",
+    "address": "",
+    "phone": "",
+    "latitude": 38.812063,
+    "longitude": -9.224115,
+    "source": "https://www.openstreetmap.org/way/273993619"
+  },
+  {
+    "id": "cb-osm-way280243176",
+    "name": "Bombeiros Voluntários de Torres Vedras (Secção de Silveira)",
+    "address": "",
+    "phone": "",
+    "latitude": 39.110208,
+    "longitude": -9.364426,
+    "source": "https://www.openstreetmap.org/way/280243176"
+  },
+  {
+    "id": "cb-osm-way304778827",
+    "name": "Bombeiros Voluntários do Montijo",
+    "address": "Avenida Bombeiros Voluntários do Montijo 219, Montijo",
+    "phone": "212301542",
+    "latitude": 38.708508,
+    "longitude": -8.962406,
+    "source": "https://www.openstreetmap.org/way/304778827"
+  },
+  {
+    "id": "cb-osm-way306717178",
+    "name": "Regimento de Sapadores Bombeiros",
+    "address": "Rua da Constituição 1418, 4250-161 Porto",
+    "phone": "225073700",
+    "latitude": 41.164116,
+    "longitude": -8.614567,
+    "source": "https://www.openstreetmap.org/way/306717178"
+  },
+  {
+    "id": "cb-osm-way328631937",
+    "name": "Bombeiros de Lordelo",
+    "address": "",
+    "phone": "",
+    "latitude": 41.233372,
+    "longitude": -8.414861,
+    "source": "https://www.openstreetmap.org/way/328631937"
+  },
+  {
+    "id": "cb-osm-way330998661",
+    "name": "Bombeiros Voluntários de Pombal - 5ª Companhia",
+    "address": "",
+    "phone": "",
+    "latitude": 39.942006,
+    "longitude": -8.771601,
+    "source": "https://www.openstreetmap.org/way/330998661"
+  },
+  {
+    "id": "cb-osm-way342381151",
+    "name": "Bombeiros Voluntários de Pedrouços",
+    "address": "",
+    "phone": "",
+    "latitude": 41.186024,
+    "longitude": -8.588776,
+    "source": "https://www.openstreetmap.org/way/342381151"
+  },
+  {
+    "id": "cb-osm-way358861708",
+    "name": "Bombeiros Voluntários de Melres",
+    "address": "",
+    "phone": "",
+    "latitude": 41.058441,
+    "longitude": -8.397804,
+    "source": "https://www.openstreetmap.org/way/358861708"
+  },
+  {
+    "id": "cb-osm-way369199440",
+    "name": "Bombeiros Voluntários de Torres Vedras",
+    "address": "",
+    "phone": "",
+    "latitude": 39.089495,
+    "longitude": -9.262723,
+    "source": "https://www.openstreetmap.org/way/369199440"
+  },
+  {
+    "id": "cb-osm-way375521564",
+    "name": "Bombeiros Voluntários do Fundão - 6.ª Secção - Soalheira",
+    "address": "",
+    "phone": "",
+    "latitude": 40.036673,
+    "longitude": -7.479101,
+    "source": "https://www.openstreetmap.org/way/375521564"
+  },
+  {
+    "id": "cb-osm-way380519007",
+    "name": "Bombeiros de Pindelo dos Milagres",
+    "address": "",
+    "phone": "",
+    "latitude": 40.808079,
+    "longitude": -7.963767,
+    "source": "https://www.openstreetmap.org/way/380519007"
+  },
+  {
+    "id": "cb-osm-way419515644",
+    "name": "Bombeiros Voluntários de Águeda - Secção de Agadão",
+    "address": "Lomba",
+    "phone": "",
+    "latitude": 40.540917,
+    "longitude": -8.315084,
+    "source": "https://www.openstreetmap.org/way/419515644"
+  },
+  {
+    "id": "cb-osm-way426628294",
+    "name": "Bombeiros Voluntários da Batalha - Quartel de São Mamede",
+    "address": "",
+    "phone": "",
+    "latitude": 39.623087,
+    "longitude": -8.714084,
+    "source": "https://www.openstreetmap.org/way/426628294"
+  },
+  {
+    "id": "cb-osm-way437770239",
+    "name": "Bombeiros Voluntários de Côja",
+    "address": "",
+    "phone": "",
+    "latitude": 40.268732,
+    "longitude": -7.993792,
+    "source": "https://www.openstreetmap.org/way/437770239"
+  },
+  {
+    "id": "cb-osm-way468727896",
+    "name": "Antigos Bombeiros Voluntários de Canelas",
+    "address": "",
+    "phone": "",
+    "latitude": 41.079433,
+    "longitude": -8.60171,
+    "source": "https://www.openstreetmap.org/way/468727896"
+  },
+  {
+    "id": "cb-osm-way473022066",
+    "name": "Bombeiros Voluntários da Figueira da Foz - Secção do Paião",
+    "address": "",
+    "phone": "",
+    "latitude": 40.067871,
+    "longitude": -8.808342,
+    "source": "https://www.openstreetmap.org/way/473022066"
+  },
+  {
+    "id": "cb-osm-way491957525",
+    "name": "Bombeiros Voluntários de Almeida",
+    "address": "",
+    "phone": "",
+    "latitude": 40.729493,
+    "longitude": -6.899984,
+    "source": "https://www.openstreetmap.org/way/491957525"
+  },
+  {
+    "id": "cb-osm-way509506939",
+    "name": "Bombeiros Voluntários Espinhenses",
+    "address": "Rua 16, Espinho",
+    "phone": "",
+    "latitude": 41.00905,
+    "longitude": -8.641062,
+    "source": "https://www.openstreetmap.org/way/509506939"
+  },
+  {
+    "id": "cb-osm-way520379341",
+    "name": "Corpo de Bombeiros",
+    "address": "",
+    "phone": "",
+    "latitude": 38.582299,
+    "longitude": -8.991217,
+    "source": "https://www.openstreetmap.org/way/520379341"
+  },
+  {
+    "id": "cb-osm-way524507683",
+    "name": "Bombeiros Privativos da Vista Alegre",
+    "address": "",
+    "phone": "",
+    "latitude": 40.59086,
+    "longitude": -8.683103,
+    "source": "https://www.openstreetmap.org/way/524507683"
+  },
+  {
+    "id": "cb-osm-way524507702",
+    "name": "Polo de Formação dos Bombeiros Voluntários de Vagos",
+    "address": "",
+    "phone": "",
+    "latitude": 40.550188,
+    "longitude": -8.676499,
+    "source": "https://www.openstreetmap.org/way/524507702"
+  },
+  {
+    "id": "cb-osm-way524619738",
+    "name": "Bombeiros Privativos da Portucel - Cacia",
+    "address": "",
+    "phone": "",
+    "latitude": 40.685137,
+    "longitude": -8.596052,
+    "source": "https://www.openstreetmap.org/way/524619738"
+  },
+  {
+    "id": "cb-osm-way524625419",
+    "name": "Bombeiros Voluntários de Cantanhede - Secção da Tocha",
+    "address": "Rua Engenheiro Manuel Queiró, 3060-716 Tocha",
+    "phone": "",
+    "latitude": 40.317644,
+    "longitude": -8.755179,
+    "source": "https://www.openstreetmap.org/way/524625419"
+  },
+  {
+    "id": "cb-osm-way543195113",
+    "name": "Bombeiros Voluntários de Unhais o Velho",
+    "address": "",
+    "phone": "",
+    "latitude": 40.131069,
+    "longitude": -7.813244,
+    "source": "https://www.openstreetmap.org/way/543195113"
+  },
+  {
+    "id": "cb-osm-way558551166",
+    "name": "Bombeiros Voluntários de Belas",
+    "address": "",
+    "phone": "",
+    "latitude": 38.776095,
+    "longitude": -9.26133,
+    "source": "https://www.openstreetmap.org/way/558551166"
+  },
+  {
+    "id": "cb-osm-way564888960",
+    "name": "Bombeiros de Carcavelos",
+    "address": "",
+    "phone": "",
+    "latitude": 38.692179,
+    "longitude": -9.339112,
+    "source": "https://www.openstreetmap.org/way/564888960"
+  },
+  {
+    "id": "cb-osm-way586446369",
+    "name": "Bombeiros Voluntários de Vendas Novas - Secção da Landeira",
+    "address": "",
+    "phone": "",
+    "latitude": 38.596898,
+    "longitude": -8.648375,
+    "source": "https://www.openstreetmap.org/way/586446369"
+  },
+  {
+    "id": "cb-osm-way627542002",
+    "name": "Bombeiros Voluntários de Águas de Moura",
+    "address": "",
+    "phone": "",
+    "latitude": 38.583847,
+    "longitude": -8.698516,
+    "source": "https://www.openstreetmap.org/way/627542002"
+  },
+  {
+    "id": "cb-osm-way630347492",
+    "name": "Bombeiros Voluntários de Setúbal - Destacamento de Azeitão",
+    "address": "",
+    "phone": "",
+    "latitude": 38.530063,
+    "longitude": -9.01449,
+    "source": "https://www.openstreetmap.org/way/630347492"
+  },
+  {
+    "id": "cb-osm-way635402119",
+    "name": "Bombeiros Sapadores de Setúbal",
+    "address": "",
+    "phone": "",
+    "latitude": 38.536518,
+    "longitude": -8.866474,
+    "source": "https://www.openstreetmap.org/way/635402119"
+  },
+  {
+    "id": "cb-osm-way639124527",
+    "name": "Associação de Bombeiros do Sul do Concelho de Leiria",
+    "address": "Rua Quinta do Salgueiro 86, 2495-106 Santa Catarina da Serra Cardosos",
+    "phone": "244745672",
+    "latitude": 39.715853,
+    "longitude": -8.70451,
+    "source": "https://www.openstreetmap.org/way/639124527"
+  },
+  {
+    "id": "cb-osm-way643473206",
+    "name": "Bombeiros Voluntários de Tondela - Secção de Lajeosa do Dão",
+    "address": "",
+    "phone": "",
+    "latitude": 40.528832,
+    "longitude": -7.991465,
+    "source": "https://www.openstreetmap.org/way/643473206"
+  },
+  {
+    "id": "cb-osm-way678788956",
+    "name": "Regimento de Sapadores Bombeiros - 1ª Companhia - Quartel do Martim Moniz",
+    "address": "",
+    "phone": "",
+    "latitude": 38.715252,
+    "longitude": -9.137393,
+    "source": "https://www.openstreetmap.org/way/678788956"
+  },
+  {
+    "id": "cb-osm-way761457458",
+    "name": "Bombeiros Voluntários da Póvoa de Santa Iria",
+    "address": "Avenida Dom Vicente Afonso Valente, 2625-080 Póvoa de Santa Iria",
+    "phone": "219590032",
+    "latitude": 38.862884,
+    "longitude": -9.066728,
+    "source": "https://www.openstreetmap.org/way/761457458"
+  },
+  {
+    "id": "cb-osm-way792588918",
+    "name": "Secção Destacada dos Bombeiros Voluntários de Angra do Heroísmo",
+    "address": "",
+    "phone": "",
+    "latitude": 38.791362,
+    "longitude": -27.305995,
+    "source": "https://www.openstreetmap.org/way/792588918"
+  },
+  {
+    "id": "cb-osm-way803155954",
+    "name": "Centro de Formação e Instrução dos Bombeiros Voluntários da Cruz Verde",
+    "address": "",
+    "phone": "",
+    "latitude": 41.293624,
+    "longitude": -7.723901,
+    "source": "https://www.openstreetmap.org/way/803155954"
+  },
+  {
+    "id": "cb-osm-way826105771",
+    "name": "Corpo de Bombeiros Sapadores de Viseu",
+    "address": "",
+    "phone": "",
+    "latitude": 40.727174,
+    "longitude": -7.890872,
+    "source": "https://www.openstreetmap.org/way/826105771"
+  },
+  {
+    "id": "cb-osm-way833475469",
+    "name": "Bombeiros Voluntários De Barcelinhos",
+    "address": "",
+    "phone": "",
+    "latitude": 41.526774,
+    "longitude": -8.623016,
+    "source": "https://www.openstreetmap.org/way/833475469"
+  },
+  {
+    "id": "cb-osm-way905929117",
+    "name": "Bombeiros Voluntários do Zambujal",
+    "address": "",
+    "phone": "",
+    "latitude": 38.871762,
+    "longitude": -9.123422,
+    "source": "https://www.openstreetmap.org/way/905929117"
+  },
+  {
+    "id": "cb-osm-way918858186",
+    "name": "Destacamento da Cidade",
+    "address": "",
+    "phone": "",
+    "latitude": 40.66043,
+    "longitude": -7.916854,
+    "source": "https://www.openstreetmap.org/way/918858186"
+  },
+  {
+    "id": "cb-osm-way94831613",
+    "name": "Bombeiros Voluntários da Ericeira",
+    "address": "Rua dos Bombeiros Voluntários, 2655-246 Ericeira",
+    "phone": "261861166",
+    "latitude": 38.965764,
+    "longitude": -9.416209,
+    "source": "https://www.openstreetmap.org/way/94831613"
+  },
+  {
+    "id": "cb-osm-way971800565",
+    "name": "Bombeiros Voluntários de Barrancos",
+    "address": "",
+    "phone": "",
+    "latitude": 38.130768,
+    "longitude": -6.976975,
+    "source": "https://www.openstreetmap.org/way/971800565"
+  }
+]
